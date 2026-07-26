@@ -28,16 +28,19 @@ Different models excel at different tasks. This guide helps you choose the right
 ### Priority: Speed (Low Latency)
 1. GPT-5.4 nano
 2. GPT-5 mini
-3. Gemini 3 Flash
-4. Claude Haiku 4.5
-5. MAI-Code-1-Flash
+3. GPT-5.6 Luna
+4. Gemini 3 Flash
+5. Claude Haiku 4.5
+6. MAI-Code-1-Flash
 
 ### Priority: Quality (Best Results)
-1. GPT-5.5
-2. Claude Opus 4.8
-3. Claude Fable 5
-4. Claude Sonnet 5
-5. Gemini 3.1 Pro
+1. GPT-5.6 Sol
+2. GPT-5.5
+3. Claude Opus 5
+4. Claude Opus 4.8
+5. Claude Fable 5
+6. Claude Sonnet 5
+7. Gemini 3.1 Pro
 
 ### Priority: Cost Efficiency
 1. GPT-5.4 nano ($0.20 input / $1.25 output per 1M tokens)
@@ -45,13 +48,16 @@ Different models excel at different tasks. This guide helps you choose the right
 3. Raptor mini ($0.25 / $2.00)
 4. Gemini 3 Flash ($0.50 / $3.00)
 5. GPT-5.4 mini ($0.75 / $4.50)
+6. Kimi K2.7 Code ($0.95 / $4.00)
+7. GPT-5.6 Luna ($1.00 / $6.00)
 
 ### Priority: Autonomous/Agentic Work
 1. GPT-5.3-Codex (purpose-built for agents)
 2. Claude Fable 5 (first-attempt correctness, parallel tool batching)
 3. GPT-5.4 mini (codebase exploration, tool precision)
 4. Gemini 3.1 Pro (edit-then-test loops)
-5. Claude Opus 4.8
+5. Claude Opus 5
+6. GPT-5.6 Sol
 
 ---
 
@@ -78,14 +84,14 @@ When you select **Auto** in Copilot, the system automatically chooses the optima
 
 ## Provider Comparison
 
-| Aspect | OpenAI (GPT) | Anthropic (Claude) | Google (Gemini) | Microsoft/GitHub |
-|--------|-------------|-------------------|----------------|-----------------|
-| **Strongest area** | Versatility, reasoning | Code quality, safety | Multimodal, speed | Cost efficiency |
-| **Model range** | Nano → 5.5 | Haiku → Fable | Flash → Pro | Single model each |
-| **Long context** | GPT-5.4, 5.5 (272K+) | Not tiered | Gemini 3.1 Pro (200K+) | N/A |
-| **Agentic focus** | Codex, 5.4 mini | Fable 5, Opus | Gemini 3.1 Pro | N/A |
-| **Budget option** | 5.4 nano ($0.20) | Haiku ($1.00) | Flash ($0.50) | MAI-Code ($0.75) |
-| **Cache pricing** | Input/Cached | Input/Cached/Write | Input/Cached | Input/Cached |
+| Aspect | OpenAI (GPT) | Anthropic (Claude) | Google (Gemini) | Microsoft/GitHub | Moonshot AI (Kimi) |
+|--------|-------------|-------------------|----------------|-----------------|-------------------|
+| **Strongest area** | Versatility, reasoning | Code quality, safety | Multimodal, speed | Cost efficiency | Cost-efficient versatility |
+| **Model range** | Nano → 5.6 Sol | Haiku → Opus 5 | Flash → Pro | Single model each | Single model |
+| **Long context** | GPT-5.4, 5.5, 5.6 (272K+) | Not tiered | Gemini 3.1 Pro (200K+) | N/A | N/A |
+| **Agentic focus** | Codex, 5.4 mini, 5.6 Sol | Fable 5, Opus 5 | Gemini 3.1 Pro | N/A | N/A |
+| **Budget option** | 5.4 nano ($0.20) | Haiku ($1.00) | Flash ($0.50) | MAI-Code ($0.75) | K2.7 Code ($0.95) |
+| **Cache pricing** | Input/Cached | Input/Cached/Write | Input/Cached | Input/Cached | Input/Cached |
 
 ---
 
@@ -97,8 +103,8 @@ Is this a quick/simple task?
 └── NO → Does it need autonomous/multi-step execution?
     ├── YES → GPT-5.3-Codex or Claude Fable 5
     └── NO → Does it need deep reasoning?
-        ├── YES → GPT-5.5 or Claude Opus 4.8
-        └── NO → Claude Sonnet 5 or GPT-5.4 (general purpose)
+        ├── YES → GPT-5.6 Sol or Claude Opus 5
+        └── NO → Claude Sonnet 5 or GPT-5.6 Terra (general purpose)
 ```
 
 ---

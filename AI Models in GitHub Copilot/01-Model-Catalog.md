@@ -16,10 +16,16 @@ GitHub Copilot provides access to AI models from multiple providers — OpenAI, 
 | **GPT-5.4 mini** | Lightweight | GA | Standard | Codebase exploration, grep-style tool use |
 | **GPT-5.4 nano** | Lightweight | GA | Standard | Ultra-low-cost lightweight tasks |
 | **GPT-5.5** | Powerful | GA | Standard + Long context | Deep reasoning, complex debugging, advanced architecture |
+| **GPT-5.6 Luna** | Lightweight | GA | Standard + Long context | Fast, cost-efficient coding with extended context support |
+| **GPT-5.6 Sol** | Powerful | GA | Standard + Long context | Deep reasoning and complex problem-solving (next-gen) |
+| **GPT-5.6 Terra** | Versatile | GA | Standard + Long context | General-purpose coding and multi-step analysis (next-gen) |
 
 ### Long Context Support
 - **GPT-5.4** – Default tier up to 272K tokens; Long context tier above 272K
 - **GPT-5.5** – Default tier up to 272K tokens; Long context tier above 272K
+- **GPT-5.6 Luna** – Default tier up to 200K tokens; Long context tier above 200K
+- **GPT-5.6 Sol** – Default tier up to 272K tokens; Long context tier above 272K
+- **GPT-5.6 Terra** – Default tier up to 272K tokens; Long context tier above 272K
 
 ---
 
@@ -36,7 +42,8 @@ GitHub Copilot provides access to AI models from multiple providers — OpenAI, 
 | **Claude Opus 4.6** | Powerful | GA | Complex problem-solving, sophisticated reasoning |
 | **Claude Opus 4.7** | Powerful | GA | Complex problem-solving, sophisticated reasoning |
 | **Claude Opus 4.8** | Powerful | GA | Complex problem-solving, sophisticated reasoning |
-| **Claude Opus 4.8 (fast mode)** | Powerful | Preview | Fast complex reasoning with higher throughput |
+| **Claude Opus 4.8 (fast mode)** | Powerful | GA | Fast complex reasoning with higher throughput |
+| **Claude Opus 5** | Powerful | GA | Next-generation complex problem-solving and reasoning |
 | **Claude Fable 5** | Powerful | GA | Long-horizon autonomous coding, first-attempt correctness |
 
 > **Note:** Claude Fable 5 is currently unavailable per Anthropic's announcement. Check back for updates.
@@ -51,6 +58,7 @@ GitHub Copilot provides access to AI models from multiple providers — OpenAI, 
 | **Gemini 3 Flash** | Lightweight | Public Preview | Standard | Fast, reliable lightweight coding |
 | **Gemini 3.1 Pro** | Powerful | Public Preview | Standard + Long context | Edit-then-test loops with high tool precision |
 | **Gemini 3.5 Flash** | Lightweight | GA | Standard | Fast, reliable lightweight coding |
+| **Gemini 3.6 Flash** | Versatile | GA | Standard | Fast, versatile coding with improved quality |
 
 ### Long Context Support
 - **Gemini 3.1 Pro** – Default tier up to 200K tokens; Long context tier above 200K
@@ -62,6 +70,14 @@ GitHub Copilot provides access to AI models from multiple providers — OpenAI, 
 | Model | Category | Release Status | Best For |
 |-------|----------|----------------|----------|
 | **MAI-Code-1-Flash** | Lightweight | GA | Fast, cost-efficient code tasks |
+
+---
+
+## Moonshot AI Models (Kimi)
+
+| Model | Category | Release Status | Best For |
+|-------|----------|----------------|----------|
+| **Kimi K2.7 Code** | Versatile | GA | General-purpose coding with strong cost efficiency |
 
 ---
 

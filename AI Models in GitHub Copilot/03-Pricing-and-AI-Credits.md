@@ -40,11 +40,17 @@ GitHub Copilot uses an **AI Credits** billing system. Every interaction consumes
 | GPT-5.4 nano | $0.20 | $0.02 | $1.25 | Lightweight |
 | GPT-5 mini | $0.25 | $0.025 | $2.00 | Lightweight |
 | GPT-5.4 mini | $0.75 | $0.075 | $4.50 | Lightweight |
+| GPT-5.6 Luna | $1.00 | $0.10 | $6.00 | Lightweight |
+| GPT-5.6 Luna (long context) | $2.00 | $0.20 | $9.00 | Lightweight |
 | GPT-5.3-Codex | $1.75 | $0.175 | $14.00 | Powerful |
 | GPT-5.4 | $2.50 | $0.25 | $15.00 | Versatile |
 | GPT-5.4 (long context) | $5.00 | $0.50 | $22.50 | Versatile |
+| GPT-5.6 Terra | $2.50 | $0.25 | $15.00 | Versatile |
+| GPT-5.6 Terra (long context) | $5.00 | $0.50 | $22.50 | Versatile |
 | GPT-5.5 | $5.00 | $0.50 | $30.00 | Powerful |
 | GPT-5.5 (long context) | $10.00 | $1.00 | $45.00 | Powerful |
+| GPT-5.6 Sol | $5.00 | $0.50 | $30.00 | Powerful |
+| GPT-5.6 Sol (long context) | $10.00 | $1.00 | $45.00 | Powerful |
 
 ### Anthropic
 
@@ -54,6 +60,7 @@ GitHub Copilot uses an **AI Credits** billing system. Every interaction consumes
 | Claude Sonnet 5 ⭐ | $2.00 | $0.20 | $2.50 | $10.00 | Versatile |
 | Claude Sonnet 4/4.5/4.6 | $3.00 | $0.30 | $3.75 | $15.00 | Versatile |
 | Claude Opus 4.5–4.8 | $5.00 | $0.50 | $6.25 | $25.00 | Powerful |
+| Claude Opus 5 | $5.00 | $0.50 | $6.25 | $25.00 | Powerful |
 | Claude Opus 4.8 (fast) | $10.00 | $1.00 | $12.50 | $50.00 | Powerful |
 | Claude Fable 5 | $10.00 | $1.00 | $12.50 | $50.00 | Powerful |
 
@@ -66,8 +73,15 @@ GitHub Copilot uses an **AI Credits** billing system. Every interaction consumes
 | Gemini 3 Flash | $0.50 | $0.05 | $3.00 | Lightweight |
 | Gemini 2.5 Pro | $1.25 | $0.125 | $10.00 | Powerful |
 | Gemini 3.5 Flash | $1.50 | $0.15 | $9.00 | Lightweight |
+| Gemini 3.6 Flash | $1.50 | $0.15 | $7.50 | Versatile |
 | Gemini 3.1 Pro | $2.00 | $0.20 | $12.00 | Powerful |
 | Gemini 3.1 Pro (long context) | $4.00 | $0.40 | $18.00 | Powerful |
+
+### Moonshot AI
+
+| Model | Input | Cached Input | Output | Category |
+|-------|------:|-------------:|-------:|----------|
+| Kimi K2.7 Code | $0.95 | $0.19 | $4.00 | Versatile |
 
 ### Microsoft & GitHub
 
