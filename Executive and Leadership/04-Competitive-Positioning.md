@@ -13,6 +13,14 @@ Use these questions to shape the conversation:
 3. How much do we value **ecosystem reach** and talent familiarity?
 4. Are we trying to **consolidate tools** or preserve legacy process choices?
 
+## GitHub's Core Differentiators
+
+- **Integrated platform:** plan → code → build → secure → deploy in one system
+- **AI-native:** Copilot, cloud agent workflows, code review, extensions, and MCP support
+- **Ecosystem scale:** 100M+ developers and the largest developer community
+- **Enterprise standardization:** strong identity, audit, governance, and reusable automation story
+- **CI/CD credibility:** GitHub Actions is one of the leading CI/CD platforms in the market
+
 ## GitHub vs GitLab
 
 ### High-Level View
@@ -20,10 +28,10 @@ Use these questions to shape the conversation:
 | Dimension | GitHub | GitLab |
 | --- | --- | --- |
 | Market gravity | Broadest developer ecosystem; strongest community pull | Strong enterprise DevSecOps narrative, especially in all-in-one conversations |
-| AI momentum | GitHub Copilot brand leadership and broad mindshare | GitLab Duo expanding, but smaller ecosystem pull |
+| AI momentum | Copilot brand leadership and broader market mindshare | GitLab Duo expanding, but smaller ecosystem pull |
 | Developer familiarity | Very high | Moderate to high, but generally lower than GitHub |
-| Security story | Strong with GitHub Advanced Security and partner ecosystem | Strong, especially at Ultimate tier |
-| CI/CD | Mature and flexible with Actions marketplace | Strong integrated CI/CD heritage |
+| Security story | Strong with GitHub Code Security, GitHub Secret Protection, and partner ecosystem | Strong, especially at Ultimate tier |
+| CI/CD | Mature and flexible with Actions | Strong integrated CI/CD heritage |
 | Ecosystem | Exceptionally large marketplace and open source network | Smaller ecosystem footprint |
 | Executive perception | Modern, developer-loved, innovation-forward | Strong platform alternative, especially for centralized DevSecOps buyers |
 
@@ -165,3 +173,4 @@ Response:
 - Azure DevOps Pricing: https://azure.microsoft.com/en-us/pricing/details/devops/azure-devops-services/
 - Bitbucket Pricing: https://www.atlassian.com/software/bitbucket/pricing
 - GitHub Why GitHub: https://github.com/why-github
+- GitHub Copilot docs: https://docs.github.com/en/copilot

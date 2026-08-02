@@ -55,10 +55,10 @@ Make the cost of inaction explicit. Leadership should feel the operational drag 
 **Why GitHub Is the Strategic Choice**
 
 ### On-Slide Content
-- 150M+ developers; 90%+ of Fortune 100 rely on GitHub
+- 100M+ developers; 90%+ of Fortune 100 rely on GitHub
+- 150,000+ organizations use Copilot
 - Microsoft-backed platform with enterprise-grade scale
 - Unified capabilities across code, automation, security, and AI
-- Strong developer preference and ecosystem reach
 
 ### Speaker Notes
 Anchor on external validation and platform breadth before getting into economics.
@@ -76,11 +76,11 @@ Anchor on external validation and platform breadth before getting into economics
 **What We Standardize On**
 
 ### On-Slide Content
-- GitHub Enterprise
+- GitHub Enterprise Cloud or GitHub Enterprise Server
 - GitHub Actions
-- GitHub Advanced Security
+- GitHub Code Security and GitHub Secret Protection
 - GitHub Copilot
-- Supporting governance, identity, and reusable workflows
+- Supporting governance, identity, reusable workflows, and cloud agents
 
 ### Speaker Notes
 Keep this simple and outcome-oriented. The audience does not need feature depth.
@@ -191,7 +191,7 @@ Show that adoption is manageable and staged.
 
 ### On-Slide Content
 - Platform licensing / enterprise agreement
-- Optional add-ons such as Copilot and Advanced Security
+- Optional add-ons such as Copilot Business ($19/user/month) or Copilot Enterprise ($39/user/month)
 - Enablement and migration support
 - Executive sponsorship for platform standardization
 
@@ -286,5 +286,5 @@ End with a crisp call to action.
 - GitHub Why GitHub: https://github.com/why-github
 - GitHub Enterprise: https://github.com/enterprise
 - GitHub Pricing: https://github.com/pricing
+- GitHub Copilot docs: https://docs.github.com/en/copilot
 - GitHub Copilot research: https://github.blog/news-insights/research/research-quantifying-github-copilots-impact-on-developer-productivity-and-happiness/
-- GitHub Advanced Security: https://github.com/security/advanced-security

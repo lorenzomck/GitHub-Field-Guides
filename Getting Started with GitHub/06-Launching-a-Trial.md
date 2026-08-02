@@ -14,7 +14,7 @@ GitHub offers a **free 30-day trial** of GitHub Enterprise Cloud with no credit 
 | **Users** | Up to 50 seats |
 | **Payment required** | No credit card needed |
 | **Features included** | Most Enterprise Cloud features |
-| **Not included** | GitHub Codespaces, Copilot Enterprise (separate trials available) |
+| **Not included** | Some add-ons require separate evaluation or sales engagement |
 | **After trial** | Upgrade to paid plan or downgrade to Team/Free |
 
 ---
@@ -34,7 +34,7 @@ GitHub offers a **free 30-day trial** of GitHub Enterprise Cloud with no credit 
 **2. Complete the Setup Form**
 - Enter your desired **enterprise name** (e.g., `yourcompany-trial`)
 - Provide company information (name, size, industry)
-- Accept GitHub's Evaluation License Agreement
+- Accept GitHub's evaluation terms
 
 **3. Verify Your Account**
 - Select your country
@@ -46,8 +46,8 @@ GitHub offers a **free 30-day trial** of GitHub Enterprise Cloud with no credit 
 - Your 30-day trial begins immediately
 
 **5. Set Up Your First Organization**
-- You can create up to 3 organizations during the trial
-- Or invite existing organizations into your trial enterprise
+- Create organizations for your pilot teams
+- Or invite existing organizations into your trial enterprise where applicable
 
 **6. Add Users**
 - Invite team members by email or GitHub username
@@ -68,7 +68,7 @@ GitHub offers a **free 30-day trial** of GitHub Enterprise Cloud with no credit 
 - [ ] Set up GitHub Actions CI/CD pipelines
 - [ ] Test pull request workflows and code review
 - [ ] Explore GitHub Projects for planning
-- [ ] Try GitHub Codespaces for cloud development
+- [ ] Try GitHub Codespaces for cloud development (if included in your evaluation)
 
 ### Week 3: Security & Compliance
 - [ ] Enable secret scanning on repositories
@@ -78,7 +78,7 @@ GitHub offers a **free 30-day trial** of GitHub Enterprise Cloud with no credit 
 - [ ] Test Dependabot alerts and updates
 
 ### Week 4: Advanced Features & Decision
-- [ ] Evaluate Copilot (separate trial available)
+- [ ] Evaluate Copilot (separate trial or sales-led evaluation may apply)
 - [ ] Test admin controls and policy management
 - [ ] Gather team feedback
 - [ ] Assess readiness for paid deployment
@@ -88,21 +88,23 @@ GitHub offers a **free 30-day trial** of GitHub Enterprise Cloud with no credit 
 
 ## Copilot Trial (Separate)
 
-GitHub Copilot Business offers its own trial:
-1. Go to your organization settings → **Copilot**
-2. Start the Copilot Business trial
-3. Assign seats to developers
-4. Trial lasts 30 days
+GitHub Copilot trials and evaluations vary by plan and account type:
+1. Go to your organization or enterprise settings → **Copilot**
+2. Review available evaluation options for Copilot Business or Enterprise
+3. Assign seats to pilot users
+4. Confirm trial length and eligibility in-product or with your GitHub account team
+
+> Note: Starting April 22, 2026, new self-serve sign-ups for Copilot Business for orgs on GitHub Free/Team are temporarily paused.
 
 ---
 
 ## Enterprise Server Trial
 
 If your OpCo needs an on-premises evaluation:
-1. Visit [enterprise.github.com/trial](https://enterprise.github.com/trial)
-2. Request a trial license
+1. Contact GitHub Sales or your account team
+2. Request a GitHub Enterprise Server evaluation license
 3. Download and deploy GHES on your infrastructure
-4. Trial license is valid for 45 days
+4. Confirm evaluation term and support options with GitHub
 
 ---
 
@@ -113,7 +115,7 @@ If your OpCo needs an on-premises evaluation:
 | **Upgrade to Enterprise** | Contact your GitHub account rep or purchase online |
 | **Downgrade to Team** | Retains repositories; loses enterprise features |
 | **Downgrade to Free** | Most features removed; repos remain accessible |
-| **Let trial expire** | Enterprise features disabled; data retained for 90 days |
+| **Let trial expire** | Enterprise features disabled; follow current GitHub trial retention terms |
 
 ---
 
@@ -123,13 +125,12 @@ If your OpCo needs an on-premises evaluation:
 2. **Use real workflows** – Import actual projects to test realistic scenarios
 3. **Engage stakeholders** – Include security, ops, and management in evaluation
 4. **Document findings** – Track what works and what needs configuration
-5. **Talk to GitHub** – Your account team can provide trial extensions and technical support
+5. **Talk to GitHub** – Your account team can provide evaluation guidance, extensions, and technical support
 
 ---
 
 ## References
 
-- [Set Up a Trial of GitHub Enterprise Cloud](https://docs.github.com/en/enterprise-cloud@latest/admin/overview/setting-up-a-trial-of-github-enterprise-cloud)
+- [Set up a trial of GitHub Enterprise Cloud](https://docs.github.com/en/enterprise-cloud@latest/admin/overview/setting-up-a-trial-of-github-enterprise-cloud)
 - [Enterprise Trial Page](https://github.com/enterprise)
-- [Enterprise Server Trial Request](https://enterprise.github.com/trial)
 - [Contact GitHub Sales](https://github.com/enterprise/contact)

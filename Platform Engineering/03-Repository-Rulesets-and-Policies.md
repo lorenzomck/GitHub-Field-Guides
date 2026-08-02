@@ -1,6 +1,6 @@
 # 03 - Repository Rulesets and Policies
 
-Rulesets give platform teams a scalable way to enforce repository and branch protections without relying on one-off manual configuration. They are especially valuable for organizations that need consistent compliance across many repositories while still allowing for exceptions where justified.
+Rulesets give platform teams a scalable way to enforce repository and branch protections without relying on one-off manual configuration. They are the recommended approach over legacy branch protection rules when you need consistent governance across many repositories while still allowing for targeted exceptions.
 
 ## Why Rulesets Matter
 
@@ -57,7 +57,7 @@ With repository metadata in place, platform teams can map controls to risk rathe
 
 ## Required Workflows as Policy
 
-Required workflows are a strong pattern for platform engineering because they centralize critical checks.
+Required workflows are a strong pattern for platform engineering because they centralize critical checks at the organization level.
 
 | Workflow type | Typical purpose |
 |---|---|
@@ -139,7 +139,7 @@ A mature platform team uses layered governance:
 
 ## Reference Links
 
-- [About rulesets](https://docs.github.com/repositories/configuring-branches-and-merges-in-your-repository/managing-rulesets/about-rulesets)
-- [Available rules for rulesets](https://docs.github.com/repositories/configuring-branches-and-merges-in-your-repository/managing-rulesets/available-rules-for-rulesets)
-- [About custom properties](https://docs.github.com/organizations/managing-organization-settings/managing-custom-properties-for-repositories-in-your-organization)
-- [Protected tags](https://docs.github.com/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches)
+- [About rulesets](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-rulesets/about-rulesets)
+- [Available rules for rulesets](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-rulesets/available-rules-for-rulesets)
+- [About custom properties](https://docs.github.com/en/organizations/managing-organization-settings/managing-custom-properties-for-repositories-in-your-organization)
+- [Managing rulesets](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-rulesets)

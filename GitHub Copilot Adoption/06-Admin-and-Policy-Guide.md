@@ -8,11 +8,19 @@ Provide administrators, security stakeholders, and engineering leaders with a pr
 
 ### Core Setup Steps
 
-1. Confirm the right Copilot plan and licensing model.
+1. Confirm the right Copilot plan and licensing model (typically Copilot Business or Copilot Enterprise for managed rollouts).
 2. Enable Copilot for the organization or enterprise scope.
 3. Define who can request or receive seats.
 4. Configure any available privacy, policy, and exclusion settings.
 5. Publish support and acceptable use guidance before broad rollout.
+
+## Current Plan and Feature Snapshot
+
+| Plan | Admin relevance |
+| --- | --- |
+| Copilot Business ($19/user/month) | Centralized management for organization-scale rollout |
+| Copilot Enterprise ($39/user/month) | Adds knowledge bases, Bing search grounding, and deeper enterprise governance options |
+| Copilot Pro / Pro+ / Max | Individual self-serve plans; not the default model for centrally governed enterprise adoption |
 
 ## Seat Assignment Strategies
 
@@ -53,6 +61,13 @@ Review the current commercial terms from GitHub with legal counsel. Capture the 
 - How should third-party license obligations be handled in normal review?
 
 > Policy principle: AI-assisted code should follow the same approval, testing, and attribution rules as any other code contribution.
+
+## Policy Areas to Review
+
+- Feature availability across chat surfaces, Copilot cloud agent, model selection, MCP support, and Copilot Extensions
+- Suggestions matching public code and other privacy-related controls
+- Content exclusions for repositories or paths
+- Organization versus enterprise ownership of policy decisions
 
 ## Privacy Settings and Data Handling
 
@@ -110,7 +125,8 @@ Review the current commercial terms from GitHub with legal counsel. Capture the 
 
 ## Reference Links
 
-- GitHub Copilot docs: https://docs.github.com/copilot
-- Managing policies and settings: https://docs.github.com/en/copilot/how-tos/administering-github-copilot
-- Responsible use guidance: https://docs.github.com/copilot/responsible-use-of-github-copilot-features
+- GitHub Copilot docs: https://docs.github.com/en/copilot
+- Managing policies and settings: https://docs.github.com/en/copilot/how-tos/administer-copilot
+- Enterprise policy management: https://docs.github.com/en/copilot/how-tos/administer-copilot/manage-for-enterprise/manage-enterprise-policies
+- Responsible use guidance: https://docs.github.com/en/copilot/responsible-use
 - GitHub Trust Center: https://github.com/trust-center

@@ -9,9 +9,9 @@ Bitbucket and SVN migrations often require more source-specific planning than Gi
 | Bitbucket Source | GitHub Target | Notes |
 |------------------|---------------|-------|
 | Bitbucket Cloud repos | GitHub repositories | Git history migration is straightforward |
-| Bitbucket Server/Data Center | GitHub repositories | Validate auth, network, and plugin dependencies |
+| Bitbucket Server/Data Center | GitHub repositories | GitHub Enterprise Importer is the primary path; validate auth, network, and plugin dependencies |
 | Pipelines | GitHub Actions | Rebuild pipeline logic |
-| Pull requests | Pull requests or historical reference | Review metadata portability varies |
+| Pull requests | Pull requests or historical reference | Bitbucket Server/Data Center can use Enterprise Importer; portability varies by source |
 | LFS | Git LFS | Confirm object migration |
 
 ### Bitbucket Cloud vs Server Considerations
@@ -41,11 +41,11 @@ Bitbucket and SVN migrations often require more source-specific planning than Gi
    ```
 
 5. If LFS is in use, fetch and push all LFS content.
-6. Recreate branch protections, CODEOWNERS, webhooks, and deploy keys.
+6. Recreate repository rulesets, CODEOWNERS, webhooks, and deploy keys.
 
 ## SVN-to-Git Conversion Overview
 
-Subversion migrations require converting a centralized history model into Git’s distributed model. The most common tools are `git svn` and `svn2git`.
+Subversion migrations require converting a centralized history model into Git’s distributed model. GitHub Enterprise Importer does not handle SVN sources directly, so the most common tools are `git svn` and `svn2git`.
 
 ### Tool Comparison
 
@@ -152,7 +152,7 @@ Reference: [About Git Large File Storage](https://docs.github.com/en/repositorie
 
 ## Reference Links
 
-- [About migrations to GitHub](https://docs.github.com/en/migrations/overview/about-migrations-to-github)
+- [Planning your migration to GitHub](https://docs.github.com/en/migrations/overview/planning-your-migration-to-github)
 - [Duplicating a repository](https://docs.github.com/en/repositories/creating-and-managing-repositories/duplicating-a-repository)
 - [Managing large files](https://docs.github.com/en/repositories/working-with-files/managing-large-files)
-- [GitHub Actions docs](https://docs.github.com/en/actions)
+- [GitHub Enterprise Importer for Bitbucket Server](https://docs.github.com/en/migrations/using-github-enterprise-importer/migrating-from-bitbucket-server-to-github-enterprise-cloud/migrating-repositories-from-bitbucket-server-to-github-enterprise-cloud)

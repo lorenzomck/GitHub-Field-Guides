@@ -51,9 +51,9 @@ The Copilot license is the starting point, not the ceiling. As AI-assisted engin
 ```mermaid
 graph LR
     subgraph Monthly AI Spend Per Developer
-        A["$19–$39<br/>Copilot License<br/>(Code completion, chat)"] --> B["$100–$250<br/>Moderate Use<br/>(+ Agents, debugging, testing)"]
-        B --> C["$300–$600<br/>Heavy/Power Use<br/>(+ Orchestration, autonomous agents)"]
-        C --> D["Up to $1,500<br/>Enterprise Cap<br/>(Maximum allowed spend)"]
+        A["$19–$39<br/>Copilot License<br/>(Business or Enterprise)"] --> B["$75–$200<br/>Scaled Use<br/>(+ agents, reviews, debugging)"]
+        B --> C["$200–$500<br/>Heavy/Power Use<br/>(+ orchestration, autonomous agents)"]
+        C --> D["Variable by usage<br/>AI credits and model mix"]
     end
 ```
 
@@ -61,14 +61,14 @@ graph LR
 
 | Cost Layer | Monthly/Dev | What It Covers |
 | --- | ---: | --- |
-| Copilot license (Business) | $19 | Code completion, chat, PR summaries, CLI |
-| Copilot license (Enterprise) | $39 | + Knowledge bases, fine-tuning, policy controls |
-| Agentic usage & API overflow | $50–$150 | Multi-file agents, autonomous debugging, test generation |
+| Copilot license (Business) | $19 | Code completion, chat, reviews, and enterprise controls |
+| Copilot license (Enterprise) | $39 | + organization context and broader platform integrations |
+| AI credits usage | $25–$150 | Cloud agent, higher-volume chat, multi-model and MCP-heavy workflows |
 | Complementary AI tools | $30–$100 | Specialized AI for docs, design, security, or analysis |
-| Training & enablement | $10–$20 | Prompt engineering workshops, champions program |
-| **Realistic total** | **$150–$350** | **Full AI-enabled developer experience** |
+| Training & enablement | $10–$20 | Prompting workshops, champions program, rollout support |
+| **Realistic total** | **$100–$300** | **Full AI-enabled developer experience** |
 
-> **Industry benchmark (2025–2026):** Most enterprises budget **$200–$300/month per developer** for total AI tooling. This is 2–3x the sticker price of a single Copilot license.
+> **Industry benchmark (2025–2026):** Most enterprises budget beyond the base Copilot license as usage scales. GitHub's AI credits model is **per-token/usage based, not per-request**, so output-heavy agent workflows need explicit budget guardrails.
 
 ### Why the Extra Spend Is Justified
 
@@ -93,26 +93,25 @@ Even at the higher end of AI spend ($300/month), the ROI remains nearly **2x**. 
 | Agentic debugging & testing | 1M–2M | $50–$200 |
 | Full-stack AI orchestration | 2M–5M+ | $100–$400 |
 
-> Output-heavy patterns (multi-turn agents, autonomous workflows) cost 3–5x more than simple prompt/response. Budget accordingly as your team adopts more agentic tooling.
+> Output-heavy patterns (multi-turn agents, autonomous workflows) cost more than simple prompt/response. Budget accordingly as your team adopts more agentic tooling.
 
 ### Budget Planning by Maturity Stage
 
 | Stage | Description | Recommended Monthly/Dev |
 | --- | --- | ---: |
 | **Pilot** | Testing Copilot with a small group | $19–$39 |
-| **Scaling** | Broader rollout, prompt training, early agents | $100–$200 |
-| **Mature** | Full agentic workflows, autonomous CI, AI-first culture | $250–$500 |
-| **Advanced** | Custom models, heavy orchestration, enterprise-grade agents | $500–$1,500 |
+| **Scaling** | Broader rollout, prompt training, early agents | $75–$150 |
+| **Mature** | Full agentic workflows, autonomous CI, AI-first culture | $150–$300 |
+| **Advanced** | Heavy orchestration, high-usage cloud agents, multi-model optimization | $300–$750+ |
 
 ### Executive Justification Framing
 
-> "We spend $150,000/year on each engineer. Spending $3,600/year on AI tooling — just 2.4% of their total cost — yields measurable productivity gains of $7,000+ per developer annually. The question isn't whether to invest in AI for developers. It's how quickly we can scale from $39/month to $300/month and capture the full value curve."
+> "We spend $150,000/year on each engineer. Spending $3,600/year on AI tooling — just 2.4% of their total cost — yields measurable productivity gains of $7,000+ per developer annually. The question isn't whether to invest in AI for developers. It's how quickly we can scale from $39/month to a governed usage model that captures the full value curve."
 
 ### Reference Sources
 
 - [DX: AI Coding Assistant Pricing & ROI Guide (2026)](https://getdx.com/blog/ai-coding-assistant-pricing/)
 - [DX: Total Cost of Ownership of AI Coding Tools](https://getdx.com/blog/ai-coding-tools-implementation-cost/)
-- [Morphl: AI Coding Costs — Claude vs Codex vs Gemini](https://www.morphllm.com/ai-coding-costs)
 - [Rize: GitHub Copilot ROI — What the Data Shows](https://rize.io/blog/copilot-roi-data)
 - [Worklytics: Measuring Copilot's Impact](https://www.worklytics.co/blog/measuring-github-copilots-impact)
 - [Onprem.ai: AI Costs by Office Role](https://www.onprem.ai/en/knowhow/llm-costs-by-office-role/)
@@ -149,7 +148,7 @@ The ROI conversation should include avoided losses, not only productivity gains.
 | Data Point | Business Relevance | Source |
 | --- | --- | --- |
 | IBM's *Cost of a Data Breach Report* continues to place average breach cost in the **multi-million-dollar** range globally | Security prevention economics materially matter at executive level | https://www.ibm.com/reports/data-breach |
-| Earlier and more automated detection is cheaper than late-stage remediation | Shift-left security reduces rework, incident exposure, and audit strain | GitHub Advanced Security materials |
+| Earlier and more automated detection is cheaper than late-stage remediation | Shift-left security reduces rework, incident exposure, and audit strain | GitHub Code Security / Secret Protection materials |
 | Integrated secret scanning, code scanning, and dependency review reduce the chance that known issues reach production | Embedded controls lower operational and governance cost | https://github.com/security/advanced-security |
 
 ### Avoidance Model
@@ -395,5 +394,5 @@ Assumptions:
 
 - GitHub Copilot productivity research: https://github.blog/news-insights/research/research-quantifying-github-copilots-impact-on-developer-productivity-and-happiness/
 - GitHub Actions / CI/CD: https://github.com/solutions/use-case/ci-cd
-- GitHub Advanced Security: https://github.com/security/advanced-security
+- GitHub Copilot docs: https://docs.github.com/en/copilot
 - IBM Cost of a Data Breach: https://www.ibm.com/reports/data-breach

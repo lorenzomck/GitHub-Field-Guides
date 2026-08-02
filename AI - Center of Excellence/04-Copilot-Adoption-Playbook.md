@@ -35,7 +35,7 @@ Start with high-value, low-risk use cases to build confidence and demonstrate RO
 - Configure Copilot policies at the organization level
 - Use IP indemnity features (GitHub Copilot Business/Enterprise)
 - Block suggestions matching public code (if required by policy)
-- Review [firewall and network requirements](https://docs.github.com/en/enterprise-cloud@latest/copilot/responsible-use/agents)
+- Review [Copilot responsible use and network requirements](https://docs.github.com/en/copilot/responsible-use)
 
 ### Process Guardrails
 - All AI-generated code must pass the same review standards as human-written code
@@ -69,8 +69,8 @@ Start with high-value, low-risk use cases to build confidence and demonstrate RO
 - Pair champions with teams that have not adopted yet
 
 ### Training Resources
-- [GitHub Copilot Chat – Responsible Use](https://docs.github.com/en/enterprise-cloud@latest/copilot/responsible-use/chat)
-- [GitHub Copilot Agents – Responsible Use](https://docs.github.com/en/enterprise-cloud@latest/copilot/responsible-use/agents)
+- [GitHub Copilot responsible use](https://docs.github.com/en/copilot/responsible-use)
+- [Supported AI models in GitHub Copilot](https://docs.github.com/en/copilot/reference/ai-models/supported-models)
 - Shared prompt library *(create and maintain in a shared repo)*
 
 ---
@@ -80,14 +80,14 @@ Start with high-value, low-risk use cases to build confidence and demonstrate RO
 ### Continuous Feedback
 - **Channel**: Dedicated Slack/Teams channel for questions, tips, and issues
 - **Surveys**: Monthly pulse survey (3 questions: usefulness, friction, suggestions)
-- **Metrics**: Track via [Copilot Metrics API](https://docs.github.com/en/enterprise-cloud@latest/copilot/rolling-out-github-copilot-at-scale/analyzing-usage-over-time)
+- **Metrics**: Track via [Copilot usage analysis docs](https://docs.github.com/en/enterprise-cloud@latest/copilot/how-tos/administer-copilot/view-usage-and-adoption)
 
 ### Key Metrics to Track
 | Metric | Source | Cadence |
 |--------|--------|---------|
 | Active users / seats | Copilot admin dashboard | Weekly |
-| Acceptance rate | Copilot Metrics API | Weekly |
-| Lines suggested vs. accepted | Copilot Metrics API | Monthly |
+| Acceptance rate | Copilot usage analytics | Weekly |
+| Lines suggested vs. accepted | Copilot usage analytics | Monthly |
 | Developer satisfaction | Survey | Monthly |
 | Time saved (self-reported) | Survey | Quarterly |
 | Incidents / policy violations | Incident tracker | Ongoing |

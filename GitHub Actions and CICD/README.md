@@ -41,8 +41,8 @@ GitHub Actions gives teams a unified automation platform inside GitHub for conti
 
 ## Official References
 
-- [GitHub Actions documentation](https://docs.github.com/actions)
-- [Workflow syntax for GitHub Actions](https://docs.github.com/actions/using-workflows/workflow-syntax-for-github-actions)
-- [Secure use reference](https://docs.github.com/actions/security-guides/security-hardening-for-github-actions)
-- [Managing larger runners](https://docs.github.com/actions/using-github-hosted-runners/about-larger-runners)
-- [GitHub Actions Importer](https://docs.github.com/actions/migrating-to-github-actions/automated-migrations/about-github-actions-importer)
+- [GitHub Actions documentation](https://docs.github.com/en/actions)
+- [Workflow syntax for GitHub Actions](https://docs.github.com/en/actions/reference/workflows-and-actions/workflow-syntax)
+- [Secure use reference](https://docs.github.com/en/actions/reference/security/secure-use)
+- [Managing larger runners](https://docs.github.com/en/actions/how-tos/manage-runners/larger-runners)
+- [GitHub Actions Importer](https://docs.github.com/en/actions/tutorials/migrate-to-github-actions/automated-migrations/use-github-actions-importer)

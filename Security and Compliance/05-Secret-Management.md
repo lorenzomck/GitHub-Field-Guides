@@ -65,6 +65,7 @@ OIDC allows GitHub Actions workflows to obtain short-lived cloud credentials wit
 |---|---|
 | Secret scanning | Detects committed secrets in repositories and history |
 | Push protection | Stops supported secrets before they land in the repo |
+| Delegated bypass & dismissal | Lets approved reviewers handle push protection bypasses and alert dismissals with accountability |
 | Custom patterns | Extends detection to internal token formats |
 | Alert workflow | Routes findings to owners for revocation and cleanup |
 
@@ -72,9 +73,12 @@ OIDC allows GitHub Actions workflows to obtain short-lived cloud credentials wit
 
 - [ ] Enable secret scanning for all eligible repositories.
 - [ ] Turn on push protection where available.
+- [ ] Decide whether delegated bypass and delegated alert dismissal are needed for regulated teams.
 - [ ] Add custom patterns for internal credential formats.
 - [ ] Define severity, ownership, and revocation playbooks.
 - [ ] Track mean time to revoke and remove exposed secrets.
+
+> **Note:** Secret scanning and push protection are free for public repositories, while private and internal coverage requires GitHub Secret Protection (or the legacy GHAS bundle).
 
 ## Custom Patterns
 
@@ -120,7 +124,7 @@ Use custom patterns when your organization issues tokens or identifiers that pub
 
 ## Reference Links
 
-- [Using secrets in GitHub Actions](https://docs.github.com/en/actions/security-for-github-actions/using-secrets-in-github-actions)
+- [Using secrets in GitHub Actions](https://docs.github.com/en/actions/how-tos/write-workflows/choose-what-workflows-do/use-secrets)
 - [About security hardening with OIDC](https://docs.github.com/en/actions/deployment/security-hardening-your-deployments/about-security-hardening-with-openid-connect)
 - [OpenID Connect for AWS](https://docs.github.com/en/actions/deployment/security-hardening-your-deployments/configuring-openid-connect-in-amazon-web-services)
 - [OpenID Connect for Azure](https://docs.github.com/en/actions/deployment/security-hardening-your-deployments/configuring-openid-connect-in-azure)

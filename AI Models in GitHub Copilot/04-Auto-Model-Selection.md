@@ -8,7 +8,7 @@ GitHub Copilot's **Auto** setting automatically selects the optimal AI model for
 
 ## How Auto Works
 
-When you select "Auto" as your model preference, Copilot evaluates each request and routes it to the most appropriate model based on:
+When you select "Auto" as your model preference, Copilot evaluates each request and routes it to the most appropriate model from a **curated subset** of supported models based on:
 
 | Factor | How It's Used |
 |--------|---------------|
@@ -16,6 +16,7 @@ When you select "Auto" as your model preference, Copilot evaluates each request 
 | **Context length** | Large context → models with long context tiers |
 | **Task type** | Agentic tasks → Codex/agent-optimized models; chat → versatile models |
 | **Model availability** | Routes around capacity constraints in real-time |
+| **Admin policy** | Honors model restrictions configured by your org or enterprise admins |
 | **Cost optimization** | Selects the cheapest model that can handle the task well |
 
 ---
@@ -52,11 +53,11 @@ As new models are added or existing ones are improved, Auto automatically incorp
 
 | Scenario | Better Choice |
 |----------|---------------|
-| You need maximum reasoning for a hard problem | GPT-5.5, Claude Opus 4.8 |
-| You want the absolute cheapest option | GPT-5.4 nano |
+| You need maximum reasoning for a hard problem | Claude Opus 5, GPT-5.6 Sol, GPT-5.5 |
+| You want the absolute cheapest option | GPT-5.6 Luna or GPT-5.4 nano |
 | You prefer a specific model's coding style | Select that model directly |
-| You need long context guaranteed | GPT-5.4/5.5 or Gemini 3.1 Pro |
-| You're doing autonomous/agentic work | GPT-5.3-Codex, Claude Fable 5 |
+| You need long context guaranteed | GPT-5.4/5.5/5.6, Gemini 3.1 Pro, or Grok 4.5 |
+| You're doing autonomous/agentic work | GPT-5.3-Codex, Claude Fable 5, GPT-5.6 Terra |
 | You need consistency across a session | Pin a specific model |
 
 ---
@@ -75,8 +76,8 @@ As new models are added or existing ones are improved, Auto automatically incorp
 
 ### As an Admin (Default for Org)
 - Auto is the default selection for new users
-- Admins can set recommended models but cannot force-lock to Auto
-- Users can always override for individual interactions
+- Admins can restrict which models are available, which also narrows Auto's routing pool
+- Users can still override to an allowed model for individual interactions
 
 ---
 
@@ -103,5 +104,5 @@ As new models are added or existing ones are improved, Auto automatically incorp
 
 ## References
 
-- [About Copilot Auto Model Selection](https://docs.github.com/en/copilot/concepts/auto-model-selection)
+- [About Copilot Auto Model Selection](https://docs.github.com/en/copilot/concepts/models/auto-model-selection)
 - [Changing Your AI Model](https://docs.github.com/en/copilot/using-github-copilot/asking-github-copilot-questions-in-your-ide#changing-your-ai-model)

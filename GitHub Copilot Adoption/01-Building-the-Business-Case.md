@@ -14,6 +14,18 @@ GitHub Copilot can reduce time spent on boilerplate, accelerate comprehension of
 
 > Recommendation: use a conservative modeled range for budgeting (for example, 10-20% net effective gain), then compare it with observed pilot results.
 
+## Current Plan Snapshot (August 2026)
+
+| Plan | Positioning | Notes for adoption planning |
+| --- | --- | --- |
+| Copilot Free | Individual trial entry point | Limited usage, auto model selection only |
+| Copilot Pro | $10/user/month | Unlimited completions, model selection, and Copilot cloud agent |
+| Copilot Pro+ / Max | Higher-end individual plans | More AI credits, premium models, and priority access |
+| Copilot Business | $19/user/month | Centralized management for organizations |
+| Copilot Enterprise | $39/user/month | Adds enterprise features such as knowledge bases and Bing search grounding |
+
+For enterprise rollouts, most organizations will compare **Copilot Business** and **Copilot Enterprise**, while reserving individual plans for unsupported edge cases or personal experimentation.
+
 ## ROI Framework
 
 ### Value Levers
@@ -157,7 +169,9 @@ Decision date:
 ## Recommended Reference Links
 
 - GitHub Copilot for Business overview: https://github.com/features/copilot/copilot-business
-- GitHub Copilot documentation: https://docs.github.com/copilot
-- GitHub Copilot trust, safety, and privacy resources: https://docs.github.com/copilot/responsible-use-of-github-copilot-features
-- McKinsey on generative AI and software engineering productivity: https://www.mckinsey.com
+- GitHub Copilot documentation: https://docs.github.com/en/copilot
+- GitHub Copilot plans: https://docs.github.com/en/copilot/get-started/plans
+- Supported AI models in GitHub Copilot: https://docs.github.com/en/copilot/reference/ai-models/supported-models
+- GitHub Copilot trust, safety, and privacy resources: https://docs.github.com/en/copilot/responsible-use
+- GitHub research on Copilot productivity and developer happiness: https://github.blog/news-insights/research/research-quantifying-github-copilots-impact-on-developer-productivity-and-happiness/
 - Accenture generative AI research and case studies: https://www.accenture.com

@@ -1,6 +1,6 @@
 # 03 - Migrating from GitLab
 
-GitLab migrations commonly include repositories, Git LFS objects, CI/CD pipelines, issues, merge requests, and registry assets. This guide focuses on preserving development continuity while adapting GitLab patterns to GitHub-native workflows.
+GitLab migrations commonly include repositories, Git LFS objects, CI/CD pipelines, issues, merge requests, and registry assets. GitHub Enterprise Importer is the primary GitHub path for larger GitLab migrations, while this guide focuses on preserving development continuity and adapting GitLab patterns to GitHub-native workflows.
 
 ## Capability Mapping
 
@@ -71,7 +71,7 @@ Reference: [Duplicating a repository](https://docs.github.com/en/repositories/cr
 
 Documentation:
 - [Migrating to GitHub Actions](https://docs.github.com/en/actions/migrating-to-github-actions)
-- [Migrating from GitLab CI/CD to GitHub Actions](https://docs.github.com/en/actions/migrating-to-github-actions/manually-migrating-to-github-actions/migrating-from-gitlab-cicd-to-github-actions)
+- [Migrating from GitLab CI/CD to GitHub Actions](https://docs.github.com/en/actions/tutorials/migrate-to-github-actions/manual-migrations/migrate-from-gitlab-cicd)
 
 ## Issues, Merge Requests, and Planning Data
 
@@ -96,7 +96,7 @@ Documentation:
 1. Standardize labels and templates in GitHub first.
 2. Import active issues and high-value historical items.
 3. Decide whether to recreate merge request history or reference it externally.
-4. Train reviewers on pull request semantics and branch protection.
+4. Train reviewers on pull request semantics, repository rulesets, and required workflows.
 
 ## Container Registry Migration
 
@@ -124,13 +124,13 @@ GEI is a strong choice for scaling GitLab migrations, especially when you have m
 4. Pilot a small set of repos, including one with LFS and one with CI complexity.
 5. Review logs, fix edge cases, then execute migration waves.
 
-Reference: [Migrating repositories from GitLab with GitHub Enterprise Importer](https://docs.github.com/en/migrations/using-github-enterprise-importer/migrating-repositories-from-gitlab-with-github-enterprise-importer)
+References: [Migration paths to GitHub](https://docs.github.com/en/migrations/overview/migration-paths-to-github) and [Using GitHub Enterprise Importer](https://docs.github.com/en/migrations/using-github-enterprise-importer)
 
 ## Key Differences and Gotchas
 
 | Area | GitLab Behavior | GitHub Consideration |
 |------|-----------------|----------------------|
-| Merge requests | Different approval and merge settings | Recreate with branch protections and rulesets |
+| Merge requests | Different approval and merge settings | Recreate with repository rulesets, CODEOWNERS, and required workflows |
 | CI templates | `include` patterns are common | Use reusable workflows and shared actions |
 | Environments | Review apps may be built differently | Re-architect with environments and deployments |
 | Package/registry auth | Token model differs | Update automation credentials carefully |
@@ -141,7 +141,7 @@ Reference: [Migrating repositories from GitLab with GitHub Enterprise Importer](
 1. Inventory projects, runners, registries, variables, and integrations.
 2. Validate Git and LFS transfer for a pilot project.
 3. Translate `.gitlab-ci.yml` to one or more GitHub Actions workflows.
-4. Recreate branch protection, CODEOWNERS, and reviewer expectations.
+4. Recreate repository rulesets, CODEOWNERS, required workflows, and reviewer expectations.
 5. Migrate or map active issues and planning artifacts.
 6. Update registry paths and deployment automation.
 7. Run dual-platform validation during pilot and early waves.
@@ -151,5 +151,5 @@ Reference: [Migrating repositories from GitLab with GitHub Enterprise Importer](
 
 - [GitHub Enterprise Importer docs](https://docs.github.com/en/migrations/using-github-enterprise-importer)
 - [Git LFS on GitHub](https://docs.github.com/en/repositories/working-with-files/managing-large-files/about-git-large-file-storage)
-- [About pull request reviews](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/code-review/about-pull-request-reviews)
+- [Pull request reviews](https://docs.github.com/en/pull-requests/reference/pull-request-reviews)
 - [About Projects](https://docs.github.com/en/issues/planning-and-tracking-with-projects/learning-about-projects/about-projects)

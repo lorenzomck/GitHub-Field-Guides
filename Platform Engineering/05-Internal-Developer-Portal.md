@@ -20,6 +20,7 @@ An internal developer portal helps teams discover the golden path, understand se
 | Documentation site | GitHub Pages | Publish curated docs, standards, and playbooks |
 | Collaboration | Issues and Discussions | Intake, FAQs, and feedback loops |
 | Knowledge base | Wiki or docs repo | Deeper procedural content |
+| Service metadata | Custom properties and repo topics | Classify systems, owners, tiers, and lifecycle |
 | Automation entry point | Actions + issue forms | Self-service requests and approvals |
 
 ### README-driven portal pattern
@@ -142,8 +143,8 @@ A portal should help you answer whether the platform is working.
 
 ## Reference Links
 
-- [GitHub Pages documentation](https://docs.github.com/pages)
-- [GitHub Wikis](https://docs.github.com/communities/documenting-your-project-with-wikis/about-wikis)
-- [GitHub Issues forms](https://docs.github.com/issues/building-community/using-issue-forms-to-encourage-useful-issues)
+- [GitHub Pages documentation](https://docs.github.com/en/pages)
+- [GitHub Wikis](https://docs.github.com/en/communities/documenting-your-project-with-wikis/about-wikis)
+- [GitHub issue forms](https://docs.github.com/en/communities/using-templates-to-encourage-useful-issues-and-pull-requests/syntax-for-issue-forms)
 - [Backstage](https://backstage.io/)
 - [TechDocs in Backstage](https://backstage.io/docs/features/techdocs/)

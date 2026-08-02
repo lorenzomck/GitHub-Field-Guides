@@ -119,5 +119,5 @@ A maturity model helps organizations avoid treating InnerSource as a binary swit
 
 - [InnerSource Commons](https://innersourcecommons.org/)
 - [InnerSource Patterns](https://patterns.innersourcecommons.org/)
-- [GitHub: About collaborative development](https://docs.github.com/)
+- [GitHub repositories documentation](https://docs.github.com/en/repositories)
 - [GitHub CODEOWNERS documentation](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners)

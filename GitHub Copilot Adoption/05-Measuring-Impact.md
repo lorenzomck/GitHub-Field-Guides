@@ -52,6 +52,12 @@ Measure GitHub Copilot using a combination of telemetry, workflow metrics, and d
 - What examples or training would improve your usage?
 - What concerns remain about quality, privacy, or workflow fit?
 
+## What to Measure by Feature Type
+
+- Track **code completions** separately from chat and agent usage because paid plans include unlimited completions and completions are not billed as AI credits.
+- Review adoption of **Copilot Chat**, **Copilot cloud agent**, and model selection behavior alongside traditional acceptance and active-user metrics.
+- If your organization enables multiple models, segment usage by team and task type before making cost or policy decisions.
+
 ## Calculating ROI
 
 ### Practical Approach
@@ -118,6 +124,6 @@ Use external benchmarks carefully:
 
 ## Reference Links
 
-- GitHub Copilot documentation: https://docs.github.com/copilot
+- GitHub Copilot documentation: https://docs.github.com/en/copilot
 - GitHub resources and customer stories: https://resources.github.com/copilot
-- Developer productivity measurement guidance: https://queue.acm.org/detail.cfm?id=3454124
+- Developer productivity measurement guidance: https://docs.github.com/en/enterprise-cloud@latest/copilot/concepts/copilot-usage-metrics/copilot-metrics

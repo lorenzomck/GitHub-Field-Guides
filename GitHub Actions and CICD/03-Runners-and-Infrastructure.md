@@ -2,7 +2,7 @@
 
 Runner strategy is one of the most important architectural choices in GitHub Actions. It determines performance, isolation, network reach, compliance posture, and cost.
 
-> Official docs: <https://docs.github.com/actions/using-github-hosted-runners>
+> Official docs: <https://docs.github.com/en/actions/how-tos/manage-runners/github-hosted-runners>
 
 ## Runner Options Overview
 
@@ -20,7 +20,7 @@ GitHub-hosted runners are ephemeral machines provisioned by GitHub for each job.
 ### Advantages
 
 - No runner patching or lifecycle management
-- Fast setup for Linux, Windows, and macOS
+- Fast setup for Linux, Windows, and macOS on standard GitHub-hosted images
 - Clean environment for each job
 - Strong fit for public internet-facing build and test tasks
 
@@ -34,7 +34,7 @@ GitHub-hosted runners are ephemeral machines provisioned by GitHub for each job.
 
 ## Larger Runners
 
-Larger runners provide more CPU, memory, disk, or specialized capabilities than standard GitHub-hosted runners.
+Larger runners provide more CPU, memory, disk, or specialized capabilities than standard GitHub-hosted runners. As of August 2026, GitHub offers Linux and Windows larger runners from 2 to 64 vCPUs, M1 and M2 macOS larger runners, and GPU-backed runner options for qualifying workloads.
 
 ### Use them when
 
@@ -99,6 +99,12 @@ Actions Runner Controller (ARC) is a Kubernetes-based solution for managing elas
 - Autoscaling can reduce idle infrastructure cost
 - Centralized image management supports compliance and repeatability
 
+## Billing Notes
+
+- Standard GitHub-hosted runner usage is billed per minute, with operating-system multipliers that make Windows and macOS minutes cost more than Linux minutes.
+- Included monthly minutes depend on plan: **GitHub Free: 2,000**, **GitHub Team: 3,000**, **GitHub Enterprise: 50,000**.
+- Larger runners, macOS premium capacity, and GPU runners should be tracked as separate cost drivers in platform reporting.
+
 ## Cost Comparison
 
 | Dimension | GitHub-hosted | Larger runners | Self-hosted |
@@ -154,8 +160,8 @@ Never allow untrusted pull request code from forks to run on privileged self-hos
 
 ## Reference Links
 
-- [About GitHub-hosted runners](https://docs.github.com/actions/using-github-hosted-runners/about-github-hosted-runners)
-- [About larger runners](https://docs.github.com/actions/using-github-hosted-runners/about-larger-runners)
-- [About self-hosted runners](https://docs.github.com/actions/hosting-your-own-runners/about-self-hosted-runners)
-- [About Actions Runner Controller](https://docs.github.com/actions/hosting-your-own-runners/about-actions-runner-controller)
-- [Using runner groups](https://docs.github.com/actions/hosting-your-own-runners/managing-access-to-self-hosted-runners-using-groups)
+- [About GitHub-hosted runners](https://docs.github.com/en/actions/concepts/runners/github-hosted-runners)
+- [About larger runners](https://docs.github.com/en/actions/how-tos/manage-runners/larger-runners)
+- [About self-hosted runners](https://docs.github.com/en/actions/concepts/runners/self-hosted-runners)
+- [About Actions Runner Controller](https://docs.github.com/en/enterprise-cloud@latest/actions/concepts/runners/actions-runner-controller)
+- [Using runner groups](https://docs.github.com/en/actions/how-tos/manage-runners/self-hosted-runners/manage-access)

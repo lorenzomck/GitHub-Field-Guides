@@ -98,6 +98,12 @@ We are launching a GitHub Copilot pilot to help developers reduce repetitive wor
 | Week 3 | Office hours / Q&A | 45 min |
 | Week 4 | Pilot retrospective | 60 min |
 
+## Planning for Current Copilot Tiers
+
+- Use **Copilot Business** when centralized seat management is the main requirement.
+- Use **Copilot Enterprise** when you need features such as knowledge bases, Bing search grounding, and enterprise-level policy depth.
+- Treat **Copilot Pro, Pro+, and Max** as individual plans rather than the default enterprise rollout model.
+
 ## Seat Management Strategy
 
 | Practice | Guidance |
@@ -142,6 +148,6 @@ We are launching a GitHub Copilot pilot to help developers reduce repetitive wor
 
 ## Reference Links
 
-- GitHub Copilot docs: https://docs.github.com/copilot
+- GitHub Copilot docs: https://docs.github.com/en/copilot
 - GitHub Copilot rollout resources: https://resources.github.com/copilot
-- Change management guidance: https://resources.github.com/learn/pathways/copilot
+- Change management guidance: https://docs.github.com/en/enterprise-cloud@latest/copilot/tutorials/roll-out-at-scale/enable-developers/drive-adoption

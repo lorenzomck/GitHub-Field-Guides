@@ -2,66 +2,68 @@
 
 ## Overview
 
-GitHub Advanced Security (GHAS) provides integrated security tooling that helps developers find and fix vulnerabilities without leaving their workflow. It shifts security left — catching issues in pull requests before they reach production.
+GitHub Advanced Security now spans two purchasable products — **GitHub Code Security** and **GitHub Secret Protection** — plus a legacy bundle that includes both. Together, they help developers find and fix vulnerabilities without leaving their workflow.
 
 ---
 
 ## Feature Breakdown
 
-### 1. Secret Scanning
+### 1. GitHub Secret Protection
 
 **What it does:** Automatically detects credentials, API keys, tokens, and other secrets committed to your repositories.
 
 | Feature | Description |
 |---------|-------------|
-| **Pattern detection** | 200+ secret patterns from providers (AWS, Azure, Slack, Stripe, etc.) |
+| **Pattern detection** | Detects secrets from a large and growing set of supported providers |
 | **Push protection** | Blocks pushes containing detected secrets before they reach the repo |
-| **Alert management** | Admins receive alerts with remediation guidance |
+| **Delegated bypass** | Lets approved reviewers authorize push protection bypasses when needed |
+| **Delegated alert dismissal** | Supports delegated workflows for dismissing secret scanning alerts |
 | **Partner program** | GitHub notifies service providers to auto-revoke leaked credentials |
-| **Custom patterns** | Define your own regex patterns for internal secrets |
+| **Custom patterns** | Define your own patterns for internal secrets |
 | **Historical scanning** | Scans existing commit history, not just new pushes |
 
-**Pricing:** $19/active committer/month (Secret Protection add-on)
+**Pricing:** Contact GitHub for current pricing and billing details.
 
 ---
 
-### 2. Code Scanning (CodeQL)
+### 2. GitHub Code Security
 
-**What it does:** Static analysis that finds security vulnerabilities and coding errors in your source code.
+**What it does:** Finds vulnerabilities and security risks in your code and dependency changes.
 
 | Feature | Description |
 |---------|-------------|
-| **CodeQL engine** | GitHub's semantic code analysis engine |
-| **Languages supported** | JavaScript, TypeScript, Python, Java, C#, C/C++, Go, Ruby, Swift, Kotlin |
-| **PR integration** | Findings appear as annotations directly on pull requests |
-| **Custom queries** | Write custom CodeQL queries for your specific security concerns |
-| **Autofix** | AI-powered fix suggestions for common vulnerabilities |
-| **Third-party tools** | Supports SARIF uploads from any static analysis tool |
+| **Code scanning** | Search for vulnerabilities and coding errors using CodeQL or third-party tools |
+| **CodeQL CLI** | Run CodeQL locally and upload results to GitHub |
+| **Copilot Autofix** | AI-powered remediation suggestions for eligible code scanning alerts |
+| **AI-powered security detections** | Finds vulnerabilities in additional languages/frameworks during pull request review |
+| **Custom auto-triage rules for Dependabot** | Automate large-scale Dependabot triage decisions |
+| **Dependency review** | Flags vulnerable or risky dependency changes before merge |
+| **Security overview** | Centralized posture and trend visibility across repositories |
 
-**Pricing:** $30/active committer/month (Code Security add-on)
+**Pricing:** Contact GitHub for current pricing and billing details.
 
 ---
 
-### 3. Dependency Review & Dependabot
+### 3. Dependabot & Dependency Graph
 
-**What it does:** Identifies vulnerable dependencies and automatically creates pull requests to update them.
+**What it does:** Identifies vulnerable dependencies and helps you update them.
 
 | Feature | Description |
 |---------|-------------|
 | **Dependabot alerts** | Notifications when known vulnerabilities affect your dependencies |
 | **Dependabot security updates** | Auto-generated PRs to update vulnerable packages |
-| **Dependabot version updates** | Keep all dependencies current (configurable) |
-| **Dependency review** | PR check that flags new vulnerable dependencies before merge |
+| **Dependabot version updates** | Keep dependencies current (configurable) |
+| **Dependency graph** | Inventory of your dependencies and ecosystem relationships |
 | **SBOM generation** | Export Software Bill of Materials for compliance |
 
-**Pricing:** Included free with GitHub (alerts and updates); Dependency Review enforcement requires Advanced Security
+**Pricing:** Core Dependabot alerts and security updates are included with GitHub. Some premium Dependabot and dependency review capabilities are part of GitHub Code Security.
 
 ---
 
 ### 4. Security Overview Dashboard
 
 A centralized view for security teams:
-- See risk posture across all repositories
+- See risk posture across repositories
 - Track alert trends and resolution times
 - Filter by severity, tool, team, or repository
 - Export reports for compliance
@@ -96,39 +98,38 @@ Developer pushes code
 
 ---
 
-## Enabling Advanced Security
+## Enabling GitHub Security Products
 
 ### For Enterprise Cloud:
-1. Enterprise owner enables GHAS at the enterprise level
+1. Enterprise owner enables the relevant product at the enterprise level
 2. Organization admins enable for specific repos or all repos
 3. Configure code scanning workflows (default setup or custom)
 4. Enable secret scanning and push protection
 5. Monitor via Security Overview dashboard
 
 ### For Enterprise Server:
-1. Site admin enables GHAS in the Management Console
-2. Follow same org-level configuration as Cloud
-3. Ensure connectivity for vulnerability database updates (or use offline sync)
+1. Site admin enables the relevant product in the Management Console
+2. Follow the same org-level configuration approach
+3. Ensure connectivity for vulnerability database updates (or use offline sync where supported)
 
 ---
 
-## Pricing Summary
+## Product Summary
 
-| Component | Price | Billing Model |
-|-----------|-------|---------------|
-| Secret Protection | $19/mo | Per active committer |
-| Code Security | $30/mo | Per active committer |
-| Full Advanced Security (both) | $49/mo | Per active committer |
-| Dependabot (alerts + updates) | Free | Included with GitHub |
+| Product | Includes | Plan Requirement |
+|---------|----------|------------------|
+| GitHub Secret Protection | Secret scanning, push protection, delegated bypass, delegated alert dismissal, security overview | GitHub Team or GitHub Enterprise |
+| GitHub Code Security | Code scanning, CodeQL CLI, Copilot Autofix, premium Dependabot features, dependency review, security overview | GitHub Team or GitHub Enterprise |
+| GitHub Advanced Security bundle | Both products above | GitHub Team or GitHub Enterprise |
 
-**Active committer** = any user who authored a commit to a repo with GHAS enabled in the last 90 days.
+**Active committer** billing still applies to these products and is based on users who commit to protected repositories within the billing window.
 
 ---
 
 ## References
 
 - [About GitHub Advanced Security](https://docs.github.com/en/get-started/learning-about-github/about-github-advanced-security)
-- [Secret Scanning Documentation](https://docs.github.com/en/code-security/secret-scanning)
-- [Code Scanning with CodeQL](https://docs.github.com/en/code-security/code-scanning)
-- [Dependabot Documentation](https://docs.github.com/en/code-security/dependabot)
-- [Security Overview](https://docs.github.com/en/code-security/security-overview)
+- [Code scanning documentation](https://docs.github.com/en/code-security/code-scanning)
+- [Secret scanning documentation](https://docs.github.com/en/code-security/secret-scanning)
+- [Dependabot documentation](https://docs.github.com/en/code-security/dependabot)
+- [Security overview](https://docs.github.com/en/code-security/security-overview)

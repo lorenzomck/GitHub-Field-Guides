@@ -91,7 +91,7 @@ Champ  Champ  Champ
 
 - Every AI use case goes through a risk-tiered checklist before rollout
 - All AI-generated code is subject to the same review as human-written code
-- No sensitive data leaves our environment (Copilot Enterprise keeps code private)
+- No sensitive data leaves our environment without approval; Business and Enterprise plans include enterprise privacy controls for coding workflows
 - Security team reviews tool configuration before go-live
 - We document everything — audit-ready from day one
 

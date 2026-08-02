@@ -2,7 +2,7 @@
 
 Migrating to GitHub Actions is both a technical conversion and an operating model change. Successful programs start with inventory, mapping, pilot migrations, and governance rather than rewriting every pipeline at once.
 
-> Official docs: <https://docs.github.com/actions/migrating-to-github-actions>
+> Official docs: <https://docs.github.com/en/actions/tutorials/migrate-to-github-actions>
 
 ## Migration Principles
 
@@ -167,7 +167,7 @@ GitHub Actions Importer helps assess and automate migrations from supported CI/C
 
 ## Reference Links
 
-- [Migrating to GitHub Actions](https://docs.github.com/actions/migrating-to-github-actions)
-- [About GitHub Actions Importer](https://docs.github.com/actions/migrating-to-github-actions/automated-migrations/about-github-actions-importer)
-- [CI/CD migration examples](https://docs.github.com/actions/migrating-to-github-actions/manually-migrating-to-github-actions)
-- [Reusable workflows](https://docs.github.com/actions/using-workflows/reusing-workflows)
+- [Migrating to GitHub Actions](https://docs.github.com/en/actions/tutorials/migrate-to-github-actions)
+- [About GitHub Actions Importer](https://docs.github.com/en/actions/tutorials/migrate-to-github-actions/automated-migrations/use-github-actions-importer)
+- [CI/CD migration examples](https://docs.github.com/en/actions/tutorials/migrate-to-github-actions/manual-migrations)
+- [Reusable workflows](https://docs.github.com/en/actions/how-tos/reuse-automations/reuse-workflows)

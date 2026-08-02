@@ -12,11 +12,11 @@ GitHub Enterprise is available in two deployment models. This document helps you
 |--|-------------------------------|--------------------------------|
 | **Hosting** | GitHub-managed SaaS | Self-hosted (on-prem, private cloud, or VM) |
 | **Price** | $21/user/mo | $21/user/mo + infrastructure costs |
-| **Updates** | Automatic, always latest | Manual upgrades (quarterly releases) |
-| **Data Residency** | Multi-region options; EU data residency available | Full control – data stays on your infrastructure |
+| **Updates** | Automatic, always latest | Manual upgrades (release-based) |
+| **Data Residency** | Multi-region options; data residency available for eligible customers | Full control – data stays on your infrastructure |
 | **Availability** | 99.9% SLA | Depends on your infrastructure |
 | **Scalability** | Managed by GitHub | Managed by your team |
-| **Compliance** | SOC 1/2, ISO 27001, FedRAMP (in progress) | Whatever your infra supports |
+| **Compliance** | GitHub-managed compliance program and attestations | Whatever your infra and controls support |
 | **Internet Required** | Yes | Can operate air-gapped |
 
 ---
@@ -31,7 +31,7 @@ GitHub Enterprise is available in two deployment models. This document helps you
 ### Key Features
 - **Managed Infrastructure** – No servers to maintain, patch, or scale
 - **Enterprise Managed Users (EMU)** – Lifecycle-managed accounts via your IdP
-- **Data Residency** – Choose where your data is stored (EU available)
+- **Data Residency** – Regional data residency options for eligible customers
 - **Audit Log Streaming** – Stream to Splunk, Datadog, Azure, or S3
 - **GitHub Connect** – Link Cloud and Server instances for unified search and contributions
 
@@ -58,8 +58,8 @@ GitHub Enterprise is available in two deployment models. This document helps you
 
 ### Considerations
 - Requires dedicated infrastructure team for maintenance
-- Updates are manual (typically quarterly)
-- Feature releases lag behind Cloud by 1–2 quarters
+- Updates are manual
+- Feature releases typically trail GitHub Enterprise Cloud
 - Infrastructure costs are additional to the license fee
 
 ---

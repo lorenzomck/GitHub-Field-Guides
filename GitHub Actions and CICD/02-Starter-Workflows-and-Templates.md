@@ -2,7 +2,7 @@
 
 Standardization is one of the fastest ways to scale GitHub Actions successfully. GitHub provides several reuse mechanisms that help teams bootstrap quickly while still letting platform teams enforce good defaults.
 
-> Official docs: <https://docs.github.com/actions/using-workflows>
+> Official docs: <https://docs.github.com/en/actions/how-tos/write-workflows>
 
 ## Reuse Options at a Glance
 
@@ -263,7 +263,7 @@ jobs:
 
 ## Reference Links
 
-- [Using starter workflows](https://docs.github.com/actions/using-workflows/using-starter-workflows)
-- [Creating workflow templates for your organization](https://docs.github.com/actions/learn-github-actions/creating-starter-workflows-for-your-organization)
-- [Reusing workflows](https://docs.github.com/actions/using-workflows/reusing-workflows)
-- [Creating a composite action](https://docs.github.com/actions/creating-actions/creating-a-composite-action)
+- [Using starter workflows](https://docs.github.com/en/actions/how-tos/write-workflows/use-workflow-templates)
+- [Creating workflow templates for your organization](https://docs.github.com/en/actions/how-tos/reuse-automations/create-workflow-templates)
+- [Reusing workflows](https://docs.github.com/en/actions/how-tos/reuse-automations/reuse-workflows)
+- [Creating a composite action](https://docs.github.com/en/actions/tutorials/create-actions/create-a-composite-action)

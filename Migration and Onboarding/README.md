@@ -41,6 +41,6 @@
 
 - [GitHub Docs home](https://docs.github.com/)
 - [GitHub Enterprise Importer](https://docs.github.com/en/migrations/using-github-enterprise-importer)
-- [Migrating CI/CD workflows to GitHub Actions](https://docs.github.com/en/actions/migrating-to-github-actions)
+- [Migrating CI/CD workflows to GitHub Actions](https://docs.github.com/en/actions/tutorials/migrate-to-github-actions)
 - [GitHub Projects documentation](https://docs.github.com/en/issues/planning-and-tracking-with-projects)
 - [GitHub Packages documentation](https://docs.github.com/en/packages)

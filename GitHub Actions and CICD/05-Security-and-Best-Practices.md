@@ -2,7 +2,7 @@
 
 Security in GitHub Actions is not a single control; it is a layered operating model spanning identity, permissions, action provenance, environments, runner isolation, and auditability.
 
-> Official docs: <https://docs.github.com/actions/security-guides/security-hardening-for-github-actions>
+> Official docs: <https://docs.github.com/en/actions/reference/security/secure-use>
 
 ## Core Security Principles
 
@@ -156,8 +156,8 @@ Enterprise teams should monitor Actions usage and administrative changes.
 
 ## Reference Links
 
-- [Security hardening for GitHub Actions](https://docs.github.com/actions/security-guides/security-hardening-for-github-actions)
-- [Using secrets in GitHub Actions](https://docs.github.com/actions/security-guides/using-secrets-in-github-actions)
-- [About security hardening with OIDC](https://docs.github.com/actions/deployment/security-hardening-your-deployments/about-security-hardening-with-openid-connect)
-- [Managing environments for deployment](https://docs.github.com/actions/deployment/targeting-different-environments/using-environments-for-deployment)
-- [Audit log events for GitHub Actions](https://docs.github.com/enterprise-cloud@latest/admin/monitoring-activity-in-your-enterprise/auditing-the-audit-log-for-your-enterprise)
+- [Security hardening for GitHub Actions](https://docs.github.com/en/actions/reference/security/secure-use)
+- [Using secrets in GitHub Actions](https://docs.github.com/en/actions/how-tos/write-workflows/choose-what-workflows-do/use-secrets)
+- [About security hardening with OIDC](https://docs.github.com/en/actions/concepts/security/openid-connect)
+- [Managing environments for deployment](https://docs.github.com/en/actions/how-tos/deploy/configure-and-manage-deployments/manage-environments)
+- [Audit log events for GitHub Actions](https://docs.github.com/en/enterprise-cloud@latest/admin/monitoring-activity-in-your-enterprise/reviewing-audit-logs-for-your-enterprise/accessing-the-audit-log-for-your-enterprise)

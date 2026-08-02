@@ -148,6 +148,6 @@ InnerSource programs scale faster when maintainers and contributors are recogniz
 
 ## References
 
-- [GitHub Docs: About protected branches](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository)
+- [GitHub Docs: About rulesets](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-rulesets/about-rulesets)
 - [GitHub Docs: About code owners](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners)
 - [InnerSource Commons Learning Path](https://innersourcecommons.org/learn/)

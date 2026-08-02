@@ -1,6 +1,6 @@
 # 04 - GitHub Apps and Automation
 
-Automation is how platform engineering turns standards into self-service experiences. GitHub Apps, Actions, and webhooks let platform teams encode workflows such as repository provisioning, ownership assignment, compliance checks, and lifecycle management.
+Automation is how platform engineering turns standards into self-service experiences. GitHub Apps, Actions, reusable workflows, and webhooks let platform teams encode workflows such as repository provisioning, ownership assignment, compliance checks, and lifecycle management.
 
 ## Why GitHub Apps Matter for Platform Teams
 
@@ -87,7 +87,7 @@ Portal request submitted
 
 | Task | GitHub-native option | App-based option |
 |---|---|---|
-| Create repo from template | Workflow dispatch + CLI/API | App with approval workflow |
+| Create repo from template | Workflow dispatch + API | App with approval workflow |
 | Assign teams | Actions + REST API | App listening to repo events |
 | Enforce metadata | Required workflow | App comments/fails check if missing |
 | Compliance evidence | Scheduled workflow | App writes evidence to issue/check run |
@@ -118,9 +118,7 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.PLATFORM_BOT_TOKEN }}
         run: |
-          gh repo create your-org/${{ inputs.repo_name }} \
-            --private \
-            --template your-org/service-template
+          gh repo create your-org/${{ inputs.repo_name }}             --private             --template your-org/service-template
 ```
 
 ## Marketplace Apps for Platform Engineering
@@ -157,8 +155,8 @@ Not every capability requires a custom build. Marketplace apps can accelerate pl
 
 ## Reference Links
 
-- [GitHub Apps documentation](https://docs.github.com/apps)
-- [Webhook events and payloads](https://docs.github.com/webhooks-and-events/webhooks/webhook-events-and-payloads)
+- [GitHub Apps documentation](https://docs.github.com/en/apps)
+- [Webhook events and payloads](https://docs.github.com/en/webhooks/webhook-events-and-payloads)
 - [Probot](https://probot.github.io/)
-- [GitHub Marketplace](https://github.com/marketplace)
-- [REST API for repositories](https://docs.github.com/rest/repos)
+- [GitHub Marketplace](https://github.com/marketplace?type=apps)
+- [REST API for repositories](https://docs.github.com/en/rest/repos)

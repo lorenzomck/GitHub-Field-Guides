@@ -46,9 +46,9 @@ Help developers move from basic access to confident, effective day-to-day usage 
 
 | Feature | What It Helps With | Example |
 | --- | --- | --- |
-| Inline completions | Boilerplate, repetitive code, patterns | Generate a serializer or DTO mapping |
-| Copilot Chat | Explain, refactor, test, document | Ask for unit tests for a service class |
-| Agent mode | Multi-step repo changes with validation | Implement scoped feature work with tests |
+| Inline completions and next edit suggestions | Boilerplate, repetitive code, nearby follow-on edits | Generate a serializer or DTO mapping, then accept the follow-up edit suggestion |
+| Copilot Chat | Explain, refactor, test, document across IDE, CLI, GitHub.com, and mobile | Ask for unit tests for a service class |
+| Copilot cloud agent | Multi-step repository changes with validation and summaries | Implement scoped feature work with tests |
 | CLI assistance | Terminal-centric debugging and automation | Investigate failing tests or create docs |
 
 ## Hands-On Exercises
@@ -84,6 +84,12 @@ Prompt:
 ```text
 Create a shell script that scans application logs for timeout errors, groups them by service, and outputs the top 10 affected endpoints.
 ```
+
+## Current Capability Notes
+
+- Paid plans include **unlimited code completions**, and completions are **not** billed as AI credits.
+- Copilot Chat and Copilot cloud agent usage should still be governed with plan-aware reporting.
+- Copilot supports model selection across **20+ models from multiple providers**, subject to plan and policy settings.
 
 ## Effective Usage Habits
 
@@ -138,7 +144,7 @@ Create a shell script that scans application logs for timeout errors, groups the
 
 ## Reference Links
 
-- GitHub Copilot docs: https://docs.github.com/copilot
-- VS Code extension marketplace: https://marketplace.visualstudio.com/items?itemName=GitHub.copilot
+- GitHub Copilot docs: https://docs.github.com/en/copilot
+- VS Code extension marketplace: https://code.visualstudio.com/docs/agents/overview
 - JetBrains plugin marketplace: https://plugins.jetbrains.com/plugin/17718-github-copilot
-- Neovim plugin docs: https://docs.github.com/copilot/configuring-github-copilot/configuring-github-copilot-in-your-environment
+- Neovim plugin docs: https://docs.github.com/en/copilot/how-tos/configure-personal-settings/configure-in-ide

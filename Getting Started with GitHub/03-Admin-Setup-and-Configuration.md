@@ -14,7 +14,7 @@ This guide walks enterprise and organization administrators through the key step
 - Designate at least **two enterprise owners** for redundancy
 
 ### 1.2 Configure Identity & Access
-- **SAML SSO** – Integrate with your Identity Provider (Azure AD, Okta, OneLogin, PingIdentity)
+- **SAML SSO** – Integrate with your Identity Provider (Microsoft Entra ID, Okta, OneLogin, PingIdentity)
 - **SCIM Provisioning** – Enable automatic user provisioning and de-provisioning
 - **Enterprise Managed Users (EMU)** – Consider EMU if you want full lifecycle control from your IdP
 
@@ -66,7 +66,7 @@ This guide walks enterprise and organization administrators through the key step
   - Prevent force pushes and deletions
 - [ ] Enable secret scanning and push protection
 - [ ] Enable Dependabot alerts and security updates
-- [ ] Enable code scanning with CodeQL (if Advanced Security licensed)
+- [ ] Enable code scanning with CodeQL (if GitHub Code Security is licensed)
 
 ### 3.3 Audit and Monitoring
 - [ ] Configure audit log streaming (Splunk, Datadog, S3, Azure Blob)
@@ -134,6 +134,6 @@ This guide walks enterprise and organization administrators through the key step
 ## References
 
 - [Enterprise Admin Documentation](https://docs.github.com/en/enterprise-cloud@latest/admin)
-- [Managing SAML SSO](https://docs.github.com/en/enterprise-cloud@latest/admin/identity-and-access-management)
-- [Branch Protection Rules](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-a-branch-protection-rule)
+- [Managing SAML SSO](https://docs.github.com/en/enterprise-cloud@latest/admin/managing-iam/using-saml-for-enterprise-iam)
+- [Branch Protection Rules](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches)
 - [Audit Log](https://docs.github.com/en/enterprise-cloud@latest/admin/monitoring-activity-in-your-enterprise/reviewing-audit-logs-for-your-enterprise)

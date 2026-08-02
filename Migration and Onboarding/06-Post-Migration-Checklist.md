@@ -22,7 +22,7 @@ Migration success is determined after cutover, not at the moment repositories la
 | Commit history | Sample commit counts and dates align | Git log comparison |
 | Tags/releases | Historical release tags exist | Release/tag audit |
 | LFS files | Binary assets download correctly | Clone/open test |
-| Branch settings | Protection/rulesets match policy | Admin review |
+| Branch settings | Repository rulesets, branch protections, and required workflows match policy | Admin review |
 | CODEOWNERS/templates | Review routing and templates function | PR dry run |
 
 ## CI/CD Verification
@@ -30,7 +30,7 @@ Migration success is determined after cutover, not at the moment repositories la
 ### Critical Questions
 
 - Do pull request checks trigger correctly?
-- Do environment approvals and deployment protections work as expected?
+- Do environment approvals, deployment protections, and required workflows work as expected?
 - Can self-hosted runners reach required internal resources?
 - Are secrets, variables, and OIDC integrations functioning correctly?
 

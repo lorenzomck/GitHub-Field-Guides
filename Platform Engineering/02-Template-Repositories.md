@@ -37,6 +37,7 @@ service-template/
 │   │   ├── release.yml
 │   │   └── scorecard.yml
 │   └── ISSUE_TEMPLATE/
+├── .devcontainer/
 ├── docs/
 │   ├── architecture.md
 │   └── runbook.md
@@ -54,9 +55,10 @@ GitHub supports organization-level defaults through a dedicated `.github` reposi
 
 | Pattern | Use case |
 |---|---|
-| `.github` repo | Shared issue templates, pull request templates, reusable workflows, community health files |
+| `.github` repo | Shared issue templates, pull request templates, reusable workflows, starter workflows, community health files |
 | Template repo | Full project archetype with code, configuration, docs, and automation |
 | Reusable workflow | Shared workflow logic invoked from many repositories |
+| Composite action | Shared implementation step reused inside many workflows |
 
 ### Example reusable workflow call from a template
 
@@ -180,7 +182,7 @@ When you create templates, standardize the README sections teams should fill in:
 
 ## Reference Links
 
-- [Creating a template repository](https://docs.github.com/repositories/creating-and-managing-repositories/creating-a-template-repository)
-- [About reusable workflows](https://docs.github.com/actions/using-workflows/reusing-workflows)
-- [Creating starter workflows for your organization](https://docs.github.com/actions/using-workflows/creating-starter-workflows-for-your-organization)
-- [About community health files](https://docs.github.com/communities/setting-up-your-project-for-healthy-contributions/creating-a-default-community-health-file)
+- [Creating a template repository](https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-template-repository)
+- [About reusable workflows](https://docs.github.com/en/actions/how-tos/reuse-automations/reuse-workflows)
+- [Creating starter workflows for your organization](https://docs.github.com/en/actions/how-tos/reuse-automations/create-workflow-templates)
+- [About community health files](https://docs.github.com/en/communities/setting-up-your-project-for-healthy-contributions/creating-a-default-community-health-file)

@@ -10,7 +10,7 @@ Use this guide to help developers become productive on GitHub from day one. It c
 | Confirm team membership | Verify correct repositories and teams | ☐ |
 | Set up authentication | SSH or PAT/device/browser auth as required | ☐ |
 | Install IDE tooling | VS Code, Git, GitHub CLI, recommended extensions | ☐ |
-| Clone a repository | Verify read/write access and branch protection behavior | ☐ |
+| Clone a repository | Verify read/write access and repository ruleset behavior | ☐ |
 | Run local build/test | Ensure dev environment works end-to-end | ☐ |
 | Create first branch and PR | Validate contribution workflow | ☐ |
 
@@ -47,6 +47,7 @@ Reference: [GitHub Git cheatsheet](https://docs.github.com/en/get-started/using-
 | Visual Studio Code | Editor and GitHub integration |
 | Git | Source control CLI |
 | GitHub CLI (`gh`) | Repository, PR, and auth workflows |
+| GitHub Copilot | In-editor completions, chat, code review, and agent workflows |
 | Language SDKs | Language-specific build and test support |
 
 ### Suggested VS Code Extensions
@@ -58,7 +59,7 @@ Reference: [GitHub Git cheatsheet](https://docs.github.com/en/get-started/using-
 | EditorConfig | Consistent formatting behavior |
 | Language-specific linters | Faster feedback while coding |
 
-Reference: [VS Code and GitHub](https://docs.github.com/en/get-started/getting-started-with-git/set-up-git)
+Reference: [Set up Git](https://docs.github.com/en/get-started/getting-started-with-git/set-up-git)
 
 ## Installing GitHub CLI
 
@@ -144,16 +145,16 @@ Reference: [About authentication to GitHub](https://docs.github.com/en/authentic
 | Linked issue/task included | Improves traceability |
 | Review comments addressed | Speeds approval |
 
-## Branch Protection and Review Expectations
+## Repository Rulesets and Review Expectations
 
-Developers should understand that many repositories enforce:
+Developers should understand that many repositories enforce rules through repository rulesets (and sometimes legacy protected-branch settings), including:
 
 - Required pull request reviews.
-- Required status checks.
+- Required status checks and required workflows.
 - Conversation resolution before merge.
-- Restricted direct pushes to protected branches.
+- Restricted direct pushes to protected branches or ruleset-targeted branches.
 
-Reference: [About protected branches](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches)
+Reference: [About rulesets](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-rulesets/about-rulesets)
 
 ## Recommended Learning Path
 

@@ -42,7 +42,7 @@ GitHub features do not by themselves make an organization compliant. They help i
 |---|---|---|
 | Can security-relevant events be reconstructed? | Enterprise and organization audit logs | Audit log export or SIEM ingestion record |
 | Can repo configuration changes be tracked? | Audit events for policy, permissions, and workflow changes | Configuration change report |
-| Are code risks monitored? | GHAS alerts, Dependabot alerts, secret scanning | Alert dashboards and remediation tickets |
+| Are code and secret risks monitored? | GitHub Code Security alerts, Dependabot alerts, and GitHub Secret Protection alerts | Alert dashboards and remediation tickets |
 
 ## Framework-Specific Notes
 
@@ -121,7 +121,7 @@ GitHub features do not by themselves make an organization compliant. They help i
 | Branch/ruleset configuration | Repository settings export/screenshots | Quarterly |
 | Workflow protection settings | Actions environment and workflow configs | Quarterly |
 | Audit logs | Enterprise/org audit log exports | Monthly |
-| Security alerts | GHAS and Dependabot dashboards | Monthly |
+| Security alerts | GitHub Code Security, GitHub Secret Protection, and Dependabot dashboards | Monthly |
 | Incident records | Advisory, issue tracker, or IR platform | As needed |
 
 ### Audit Readiness Checklist
@@ -135,7 +135,7 @@ GitHub features do not by themselves make an organization compliant. They help i
 ## Reference Links
 
 - [GitHub Trust Center](https://github.com/trust-center)
-- [GitHub compliance and security resources](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement)
+- [GitHub General Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement)
 - [About audit logs](https://docs.github.com/en/enterprise-cloud@latest/admin/monitoring-activity-in-your-enterprise/reviewing-audit-logs-for-your-enterprise)
 - [About rulesets](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-rulesets/about-rulesets)
 - [Enterprise managed users](https://docs.github.com/en/enterprise-cloud@latest/admin/managing-iam/understanding-iam-for-enterprises/about-enterprise-managed-users)

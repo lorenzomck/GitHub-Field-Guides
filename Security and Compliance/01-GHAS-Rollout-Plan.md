@@ -2,7 +2,7 @@
 
 ## Objective
 
-Roll out GitHub Advanced Security (GHAS) in a measurable, low-friction way that improves developer security outcomes without overwhelming teams. The program should establish a repeatable adoption model that starts with a representative pilot and scales to the full organization.
+Roll out GitHub Advanced Security capabilities in a measurable, low-friction way that improves developer security outcomes without overwhelming teams. In August 2026, that usually means planning for **GitHub Code Security** and **GitHub Secret Protection** as separate products, while accounting for customers who still own the legacy **GitHub Advanced Security** bundle. The program should establish a repeatable adoption model that starts with a representative pilot and scales to the full organization.
 
 ## Outcomes to Target
 
@@ -28,7 +28,7 @@ Roll out GitHub Advanced Security (GHAS) in a measurable, low-friction way that 
 
 ### Readiness Checklist
 
-- [ ] Confirm GHAS licensing and target organizations.
+- [ ] Confirm whether you are deploying GitHub Code Security, GitHub Secret Protection, or the legacy GHAS bundle across target organizations.
 - [ ] Classify repositories by business criticality, language, and CI maturity.
 - [ ] Define severity-based remediation SLAs.
 - [ ] Publish exception and risk acceptance workflow.
@@ -64,10 +64,10 @@ Choose 5-15 repositories that represent your engineering landscape.
 
 | Control | Rollout guidance | Value |
 |---|---|---|
-| Secret scanning | Enable first, including push protection where supported | Fastest route to reducing credential leakage |
-| Dependency review | Require in pull requests | Blocks risky dependency changes before merge |
+| Secret scanning / Secret Protection | Enable first, including push protection where supported | Fastest route to reducing credential leakage |
+| Dependency review / Code Security | Require in pull requests | Blocks risky dependency changes before merge |
 | Dependabot alerts | Enable for all pilot repos | Establishes vulnerability backlog visibility |
-| Code scanning | Start with CodeQL default setup, then tune | Identifies exploitable patterns in first-party code |
+| Code scanning / Code Security | Start with CodeQL default setup, then tune | Identifies exploitable patterns in first-party code |
 | Dependabot security updates | Pilot auto-remediation on low-risk ecosystems | Improves patch velocity |
 
 ### Minimum Configuration Checklist
@@ -77,6 +77,7 @@ Choose 5-15 repositories that represent your engineering landscape.
 - [ ] Configure dependency graph and dependency review.
 - [ ] Enable Dependabot alerts and security updates.
 - [ ] Turn on code scanning with CodeQL default setup.
+- [ ] Decide where Copilot Autofix will be piloted for code scanning alerts.
 - [ ] Define alert triage labels, owners, and escalation paths.
 
 ## Phase 3 - Operationalize Triage and Remediation
@@ -117,7 +118,7 @@ Choose 5-15 repositories that represent your engineering landscape.
 
 ### Evidence to Collect
 
-- GHAS enablement export by organization/repository.
+- GitHub Code Security / Secret Protection enablement export by organization/repository.
 - Samples of code scanning alerts, dismissals, and remediation pull requests.
 - Screenshots or exports of dependency review and Dependabot alert dashboards.
 - Records of office hours, training, and pilot retrospectives.
@@ -166,7 +167,7 @@ Choose 5-15 repositories that represent your engineering landscape.
 ## Reference Links
 
 - [About GitHub Advanced Security](https://docs.github.com/en/get-started/learning-about-github/about-github-advanced-security)
-- [Configuring code scanning](https://docs.github.com/en/code-security/code-scanning/enabling-code-scanning)
-- [About secret scanning](https://docs.github.com/en/code-security/secret-scanning/introduction/about-secret-scanning)
+- [Code scanning](https://docs.github.com/en/code-security/code-scanning)
+- [Secret scanning](https://docs.github.com/en/code-security/secret-scanning)
 - [About dependency review](https://docs.github.com/en/code-security/supply-chain-security/understanding-your-software-supply-chain/about-dependency-review)
 - [Dependabot best practices](https://docs.github.com/en/code-security/dependabot)

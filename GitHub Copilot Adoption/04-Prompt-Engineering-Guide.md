@@ -2,7 +2,7 @@
 
 ## Purpose
 
-Teach developers to get better results from GitHub Copilot Chat, CLI, and agent workflows by providing the right context, structure, and constraints.
+Teach developers to get better results from GitHub Copilot Chat, CLI, and Copilot cloud agent workflows by providing the right context, structure, and constraints.
 
 ## Anatomy of an Effective Prompt
 
@@ -125,7 +125,7 @@ Convert this legacy utility to TypeScript. Keep runtime behavior identical and h
 This API test started failing after a refactor. Here is the error and the updated service code. Identify the likely regression, propose a minimal patch, and suggest regression tests.
 ```
 
-## Agent Mode Best Practices
+## Copilot Cloud Agent Best Practices
 
 | Practice | Why It Matters |
 | --- | --- |
@@ -140,6 +140,12 @@ This API test started failing after a refactor. Here is the error and the update
 ```text
 Implement support for filtering archived projects in the dashboard API. Update only the backend route, service, and tests. Do not change the frontend. Run the relevant test suite and summarize the result.
 ```
+
+## Models, MCP, and Extensions
+
+- When your policy allows model selection, choose the model that matches the task: fast models for iteration, stronger reasoning models for complex analysis, and premium models when quality matters more than speed.
+- Use MCP servers and Copilot Extensions to bring trusted external context into chat or agent workflows instead of pasting large amounts of raw data into prompts.
+- If your organization standardizes approved MCP servers, reference those servers in your enablement examples and support playbooks.
 
 ## Prompt Anti-Patterns
 
@@ -162,6 +168,6 @@ Validation needed:
 
 ## Reference Links
 
-- GitHub Copilot docs: https://docs.github.com/copilot
-- Prompting guidance: https://resources.github.com/learn/pathways/copilot
-- Responsible AI guidance: https://docs.github.com/copilot/responsible-use-of-github-copilot-features
+- GitHub Copilot docs: https://docs.github.com/en/copilot
+- Prompting guidance: https://docs.github.com/en/enterprise-cloud@latest/copilot/tutorials/roll-out-at-scale/enable-developers/drive-adoption
+- Responsible AI guidance: https://docs.github.com/en/copilot/responsible-use

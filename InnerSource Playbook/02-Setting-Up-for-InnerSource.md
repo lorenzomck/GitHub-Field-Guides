@@ -206,7 +206,7 @@ GitHub features can make InnerSource participation much easier when consistently
 
 ## References
 
-- [GitHub Docs: Adding a repository description and website](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/classifying-your-repository-with-topics)
+- [GitHub Docs: Classifying your repository with topics](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/classifying-your-repository-with-topics)
 - [GitHub Docs: About issue and pull request templates](https://docs.github.com/en/communities/using-templates-to-encourage-useful-issues-and-pull-requests)
 - [GitHub Docs: Searching on GitHub](https://docs.github.com/en/search-github)
 - [InnerSource Commons Patterns](https://patterns.innersourcecommons.org/)

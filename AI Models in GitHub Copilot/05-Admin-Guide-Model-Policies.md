@@ -17,6 +17,7 @@ Enterprise and organization administrators can control which AI models are avail
 | **Spending limits** | Enterprise or Org | Cap total AI credit consumption |
 | **Usage alerts** | Enterprise or Org | Notifications when usage thresholds are hit |
 | **Model category restrictions** | Enterprise or Org | Allow only Lightweight/Versatile, block Powerful tier |
+| **Auto routing pool** | Enterprise or Org | Indirectly control Auto by allowing only approved models |
 
 ### How to Configure
 
@@ -81,7 +82,7 @@ Configure alerts to be notified when:
 
 ### 1. Start with Auto as Default
 - Reduces cost through built-in discounts
-- Prevents "model shopping" behavior
+- Uses a curated subset of supported models rather than every available model
 - Still allows override when genuinely needed
 
 ### 2. Educate Before Restricting
@@ -125,16 +126,14 @@ When the credit pool is exhausted:
 
 ## Preview / Experimental Models
 
-Some models are in **Public Preview**:
-- Gemini 3 Flash
-- Gemini 3.1 Pro
-- Claude Opus 4.8 (fast mode)
+Some capabilities are still preview-oriented even when the underlying model is broadly available:
+- Gemini 3.1 Pro remains in **Public Preview**
+- Claude Opus 4.8 fast mode keeps "preview" in the mode name, even though the model is GA
 
 Admin considerations:
 - Preview models may change behavior between updates
-- Preview models are generally available to all plan types
-- You can disable preview models if you need stability guarantees
-- Preview model pricing may change at GA
+- You can disable preview-oriented options if you need stability guarantees
+- Preview pricing and availability can change when a feature reaches full GA
 
 ---
 
@@ -142,11 +141,11 @@ Admin considerations:
 
 | Concern | Guidance |
 |---------|----------|
-| **Data residency** | All models process data through GitHub's infrastructure; no data is sent directly to providers |
-| **Data retention** | Prompts and responses are not stored beyond the session (Business/Enterprise) |
-| **Training exclusion** | Business/Enterprise data is never used to train models |
-| **IP indemnity** | Applies to output regardless of which model generates it |
-| **Audit logging** | Model selection is captured in audit logs |
+| **Data residency** | Most models are brokered through GitHub's infrastructure, but always validate provider-specific terms for any model you enable |
+| **Data retention** | Review model-specific hosting and retention terms before enabling them; Claude Fable 5 has distinct Anthropic retention terms |
+| **Training exclusion** | Business/Enterprise data is generally excluded from provider training, subject to model-specific terms |
+| **IP indemnity** | Validate current Copilot commercial terms for the plans and models you enable |
+| **Audit logging** | Use billing, usage, and audit records together for model-governance evidence |
 
 ---
 
@@ -166,6 +165,7 @@ Admin considerations:
 
 ## References
 
+- [Configuring Access to AI Models in GitHub Copilot](https://docs.github.com/en/copilot/how-tos/copilot-on-github/set-up-copilot/configure-access-to-ai-models)
 - [Managing Copilot Policies](https://docs.github.com/en/copilot/managing-copilot/managing-copilot-for-your-enterprise/managing-policies-and-features-for-copilot-in-your-enterprise)
 - [Models and Pricing](https://docs.github.com/en/copilot/reference/copilot-billing/models-and-pricing)
 - [AI Model Comparison](https://docs.github.com/en/copilot/reference/ai-models/model-comparison)

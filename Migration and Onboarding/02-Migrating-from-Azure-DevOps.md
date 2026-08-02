@@ -14,7 +14,7 @@ This guide covers the most common Azure DevOps to GitHub migration paths: reposi
 
 ## Prerequisites
 
-- GitHub enterprise or organization target prepared.
+- GitHub Enterprise Cloud enterprise or organization target prepared.
 - Azure DevOps organization/project admin permissions.
 - Access to GitHub Enterprise Importer if moving repositories at scale.
 - Runner strategy decided for GitHub Actions.
@@ -27,7 +27,7 @@ This guide covers the most common Azure DevOps to GitHub migration paths: reposi
 | Method | Best For | Comments |
 |--------|----------|----------|
 | `git clone --mirror` + `git push --mirror` | Straight Git repo transfer | Simple and reliable |
-| [GitHub Enterprise Importer](https://docs.github.com/en/migrations/using-github-enterprise-importer/migrating-repositories-from-azure-devops-to-github-enterprise-cloud) | Large-scale migrations | Supports automation and tracking |
+| [GitHub Enterprise Importer](https://docs.github.com/en/migrations/ado) | Large-scale migrations | Primary path for Azure DevOps migrations; supports automation and tracking |
 | GitHub UI import | Small/simple repos | Usually not preferred for enterprise waves |
 
 ### Manual Repository Migration Steps
@@ -52,7 +52,7 @@ This guide covers the most common Azure DevOps to GitHub migration paths: reposi
    git push --mirror
    ```
 
-6. Validate branches, tags, default branch, and protected branch requirements.
+6. Validate branches, tags, the default branch, repository rulesets, and required workflows.
 
 ## Migrating Pipelines to GitHub Actions
 
@@ -79,7 +79,7 @@ This guide covers the most common Azure DevOps to GitHub migration paths: reposi
 ### Helpful Documentation
 
 - [Migrating to GitHub Actions](https://docs.github.com/en/actions/migrating-to-github-actions)
-- [Azure Pipelines migration examples](https://docs.github.com/en/actions/migrating-to-github-actions/manually-migrating-to-github-actions/migrating-from-azure-pipelines-to-github-actions)
+- [Azure Pipelines migration examples](https://docs.github.com/en/actions/tutorials/migrate-to-github-actions/manual-migrations/migrate-from-azure-pipelines)
 - [Using environments for deployment](https://docs.github.com/en/actions/deployment/targeting-different-environments)
 
 ## Azure Boards to GitHub Projects
@@ -155,19 +155,19 @@ Use GitHub Enterprise Importer (GEI) when migrating many Azure DevOps repositori
 
 1. Prepare the target enterprise and organizations.
 2. Grant required permissions in Azure DevOps and GitHub.
-3. Install and authenticate the GitHub CLI with GEI extensions if used in your process.
+3. Install and authenticate GitHub CLI, then add the current GitHub migration tooling you plan to use, including `gh-gei` for Enterprise Importer-driven migrations.
 4. Build migration source/target maps.
 5. Run a pilot migration.
 6. Review migration logs and remediate errors.
 7. Execute wave migrations and monitor completion.
 
-Reference: [Migrating repositories from Azure DevOps to GitHub Enterprise Cloud](https://docs.github.com/en/migrations/using-github-enterprise-importer/migrating-repositories-from-azure-devops-to-github-enterprise-cloud)
+Reference: [Migrating from Azure DevOps](https://docs.github.com/en/migrations/ado)
 
 ## End-to-End Step-by-Step Walkthrough
 
 1. **Assess** Azure Repos, Pipelines, Boards, Artifacts, users, and integrations.
 2. **Prepare GitHub** organizations, teams, runners, policies, and security settings.
-3. **Migrate a pilot repo** with full history and branch protections.
+3. **Migrate a pilot repo** with full history, rulesets, and required workflows.
 4. **Rebuild one CI/CD workflow** in GitHub Actions and validate parity.
 5. **Map work tracking** to GitHub Issues/Projects and migrate only required data.
 6. **Migrate packages** and update developer/CI credentials.

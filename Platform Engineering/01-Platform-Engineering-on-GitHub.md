@@ -9,7 +9,7 @@ GitHub is a strong foundation for that platform because it combines source contr
 | Challenge | What developers feel | Platform engineering response | GitHub capability |
 |---|---|---|---|
 | Tool sprawl | Too many systems and inconsistent workflows | Consolidate common tasks behind standard paths | Repositories, Actions, Issues, Projects, Codespaces |
-| Compliance overhead | Manual approvals and audit preparation | Shift controls into templates and policy | Rulesets, branch protection, audit log, required workflows |
+| Compliance overhead | Manual approvals and audit preparation | Shift controls into templates and policy | Repository rulesets, audit log, required workflows |
 | Slow onboarding | New teams reinvent scaffolding | Provide ready-to-use starting points | Template repositories, starter workflows, docs |
 | Operational inconsistency | Services look and behave differently | Standardize delivery contracts | Actions, environments, reusable workflows, CODEOWNERS |
 | Cognitive overload | Engineers must understand every platform detail | Hide complexity behind opinionated defaults | Golden paths, automation, portal experiences |
@@ -29,11 +29,12 @@ An IDP is not a single product screen. It is a collection of capabilities that p
 | IDP capability | GitHub building blocks | Example use case |
 |---|---|---|
 | Source scaffolding | Template repos, `.github` defaults, starter workflows | Create a new microservice repo with baseline CI, docs, and CODEOWNERS |
-| Delivery automation | GitHub Actions, reusable workflows, environments | Standard build-test-deploy pipeline reused across all services |
-| Governance | Rulesets, required workflows, branch protection, custom properties | Enforce signed commits and SAST scans on regulated repositories |
+| Delivery automation | GitHub Actions, reusable workflows, composite actions, environments | Standard build-test-deploy pipeline reused across all services |
+| Governance | Repository rulesets, required workflows, custom properties | Enforce signed commits and baseline checks on regulated repositories |
 | Documentation | README-driven docs, Wikis, Pages | Publish platform standards and service runbooks |
-| Service ownership | CODEOWNERS, teams, labels, repo metadata | Identify service owner, business domain, and support tier |
-| Self-service operations | GitHub Apps, Actions workflows, issue forms | Request a new repository, team access, or environment promotion |
+| Service ownership | CODEOWNERS, teams, repo topics, custom properties | Identify service owner, business domain, and support tier |
+| Self-service operations | GitHub Apps, webhooks, Actions workflows, issue forms | Request a new repository, team access, or environment promotion |
+| Developer environments | Codespaces, dev containers | Start from a ready-to-code environment with platform defaults |
 
 ### Example IDP architecture on GitHub
 
@@ -92,6 +93,7 @@ One of the primary goals of platform engineering is to reduce **extraneous cogni
 | Repository metadata | Helps teams discover ownership and lifecycle quickly |
 | README conventions | Reduces time spent searching for setup and operational context |
 | Automated issue/PR generation | Converts process steps into guided workflows |
+| Codespaces defaults | Makes local setup more consistent across teams |
 
 ### Example: replace manual setup with a template
 
@@ -145,13 +147,13 @@ Platform engineering aligns closely with the ideas in *Team Topologies*. In that
 | Phase | Focus | Example deliverables |
 |---|---|---|
 | Days 0-30 | Discovery and baseline | Inventory repo patterns, define personas, choose first golden path |
-| Days 31-60 | Standardization | Publish templates, reusable workflows, rulesets, and docs |
+| Days 31-60 | Standardization | Publish templates, reusable workflows, repository rulesets, and docs |
 | Days 61-90 | Self-service and measurement | Automate provisioning, launch portal views, track adoption metrics |
 
 ## Reference Links
 
-- [GitHub Actions documentation](https://docs.github.com/actions)
-- [Managing repository rulesets](https://docs.github.com/repositories/configuring-branches-and-merges-in-your-repository/managing-rulesets/about-rulesets)
-- [Creating a template repository](https://docs.github.com/repositories/creating-and-managing-repositories/creating-a-template-repository)
-- [GitHub Pages documentation](https://docs.github.com/pages)
+- [GitHub repositories documentation](https://docs.github.com/en/repositories)
+- [Managing repository rulesets](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-rulesets/about-rulesets)
+- [Creating a template repository](https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-template-repository)
+- [GitHub Pages documentation](https://docs.github.com/en/pages)
 - [Team Topologies](https://teamtopologies.com/)

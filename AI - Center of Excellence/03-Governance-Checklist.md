@@ -27,7 +27,7 @@ Use this checklist as a template when evaluating, approving, or reviewing AI use
 - [ ] Tool or service has been reviewed by security team
 - [ ] Authentication and access controls are in place
 - [ ] No secrets, credentials, or sensitive code are exposed to AI services
-- [ ] Network and firewall configuration reviewed (see [Copilot firewall docs](https://docs.github.com/en/enterprise-cloud@latest/copilot/responsible-use/agents))
+- [ ] Network and firewall configuration reviewed (see [GitHub Copilot responsible use docs](https://docs.github.com/en/copilot/responsible-use))
 - [ ] Supply chain risks assessed (third-party models, plugins, MCP servers)
 - [ ] Logging and audit trail enabled
 
@@ -65,7 +65,7 @@ Use this checklist as a template when evaluating, approving, or reviewing AI use
 ## Related Resources
 
 - [GitHub Copilot Trust Center](https://copilot.github.trust.page/)
-- [GitHub Copilot Agents – Responsible Use](https://docs.github.com/en/enterprise-cloud@latest/copilot/responsible-use/agents)
+- [GitHub Copilot responsible use](https://docs.github.com/en/copilot/responsible-use)
 - [Microsoft Responsible AI Resources](https://www.microsoft.com/en-us/ai/responsible-ai-resources)
 
 ---

@@ -13,11 +13,11 @@ A successful migration starts well before the first repository is moved. This gu
 
 | Area | Questions to Answer | Typical Outputs |
 |------|---------------------|-----------------|
-| Repositories | How many repos, branches, tags, protected branches, and archived projects exist? | Repository inventory, criticality tiers |
+| Repositories | How many repos, branches, tags, rulesets or protected branches, and archived projects exist? | Repository inventory, criticality tiers |
 | Pipelines | Which builds, releases, approvals, secrets, and self-hosted agents are in use? | CI/CD migration matrix |
 | Work tracking | Are boards, issues, epics, milestones, or external integrations in scope? | Planning system mapping |
 | Users and teams | Which users, groups, contractors, and service accounts need access? | Access model and team structure |
-| Security and compliance | What policies exist for SSO, SCIM, branch protection, code scanning, and audit logs? | Control mapping to GitHub |
+| Security and compliance | What policies exist for SSO, SCIM, repository rulesets, required workflows, code scanning, and audit logs? | Control mapping to GitHub |
 | Integrations | Which webhooks, bots, package feeds, and ITSM tools are attached? | Integration remediation list |
 
 ## Repository and Platform Inventory
@@ -171,7 +171,7 @@ Best when you have many teams, different compliance needs, or significant delive
 
 ## Recommended GitHub References
 
-- [About migrations to GitHub](https://docs.github.com/en/migrations/overview/about-migrations-to-github)
+- [Planning your migration to GitHub](https://docs.github.com/en/migrations/overview/planning-your-migration-to-github)
 - [Using GitHub Enterprise Importer](https://docs.github.com/en/migrations/using-github-enterprise-importer)
 - [Managing teams and people with access](https://docs.github.com/en/organizations/organizing-members-into-teams)
 - [About rulesets](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-rulesets/about-rulesets)

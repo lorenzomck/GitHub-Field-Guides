@@ -20,8 +20,8 @@ A categorized index of public references and starter assets to help your organiz
 |----------|------|------|
 | Microsoft Responsible AI Resources | Principles | [microsoft.com](https://www.microsoft.com/en-us/ai/responsible-ai-resources) |
 | GitHub Copilot Trust Center | Trust | [copilot.github.trust.page](https://copilot.github.trust.page/) |
-| GitHub Copilot Agents – Responsible Use | Docs | [docs.github.com](https://docs.github.com/en/enterprise-cloud@latest/copilot/responsible-use/agents) |
-| GitHub Security & Quality AI Features | Docs | [docs.github.com](https://docs.github.com/en/enterprise-cloud@latest/code-security/responsible-use/security-and-quality-ai-features) |
+| GitHub Copilot responsible use | Docs | [docs.github.com](https://docs.github.com/en/copilot/responsible-use) |
+| GitHub responsible use for security campaigns and AI-powered alert dismissal | Docs | [docs.github.com](https://docs.github.com/en/code-security/responsible-use) |
 | Governance Checklist Template | Checklist | [03-Governance-Checklist.md](./03-Governance-Checklist.md) |
 
 ## C. Enablement & Adoption
@@ -29,8 +29,8 @@ A categorized index of public references and starter assets to help your organiz
 | Resource | Type | Link |
 |----------|------|------|
 | GitHub Copilot Overview | Docs | [docs.github.com](https://docs.github.com/en/copilot) |
-| GitHub Copilot Chat – Responsible Use | Docs | [docs.github.com](https://docs.github.com/en/enterprise-cloud@latest/copilot/responsible-use/chat) |
-| GitHub Copilot Agents – Responsible Use | Docs | [docs.github.com](https://docs.github.com/en/enterprise-cloud@latest/copilot/responsible-use/agents) |
+| GitHub Copilot responsible use | Docs | [docs.github.com](https://docs.github.com/en/copilot/responsible-use) |
+| Supported AI models in GitHub Copilot | Docs | [docs.github.com](https://docs.github.com/en/copilot/reference/ai-models/supported-models) |
 | Copilot Adoption Playbook Template | Playbook | [04-Copilot-Adoption-Playbook.md](./04-Copilot-Adoption-Playbook.md) |
 
 ## D. Delivery & Reuse
@@ -46,7 +46,7 @@ A categorized index of public references and starter assets to help your organiz
 
 | Resource | Type | Link |
 |----------|------|------|
-| GitHub Copilot Metrics API | Docs | [docs.github.com](https://docs.github.com/en/enterprise-cloud@latest/copilot/rolling-out-github-copilot-at-scale/analyzing-usage-over-time) |
+| GitHub Copilot metrics and usage analysis | Docs | [docs.github.com](https://docs.github.com/en/enterprise-cloud@latest/copilot/how-tos/administer-copilot/view-usage-and-adoption) |
 | Adoption & productivity KPIs | Organization asset | *(Define in your quarterly review)* |
 | Value tracking template | Organization asset | *(Add link)* |
 

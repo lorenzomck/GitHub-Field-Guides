@@ -24,17 +24,40 @@ GitHub Copilot is an AI-powered developer tool that helps write code faster, und
 | Feature | Free | Pro | Business | Enterprise |
 |---------|------|-----|----------|------------|
 | **Price** | $0 | $10/user/mo | $19/user/mo | $39/user/mo |
-| **Code completions** | 2,000/mo | Unlimited | Unlimited | Unlimited |
-| **Chat/Agent requests** | 50/mo | Unlimited | Unlimited | Unlimited |
-| **Premium AI models** | Basic only | Broad selection | Broad selection | Advanced + Custom |
+| **Code completions** | Limited | Unlimited | Unlimited | Unlimited |
+| **Chat/agent usage** | Limited | Included + AI credits | Included + pooled AI credits | Included + pooled AI credits |
+| **Model selection** | Auto only | ✅ | ✅ | ✅ |
 | **Cloud agent** | ❌ | ✅ | ✅ | ✅ |
-| **Code review** | ❌ | ✅ | ✅ | ✅ |
+| **Code review** | Limited | ✅ | ✅ | ✅ |
 | **Centralized billing** | ❌ | ❌ | ✅ | ✅ |
-| **Admin/Policy controls** | ❌ | ❌ | ✅ | ✅ |
-| **SAML SSO** | ❌ | ❌ | ✅ | ✅ |
-| **Internal code context** | ❌ | ❌ | ❌ | ✅ |
-| **Custom models** | ❌ | ❌ | ❌ | ✅ |
-| **Enterprise support** | ❌ | ❌ | ❌ | ✅ |
+| **Admin/policy controls** | ❌ | ❌ | ✅ | ✅ |
+| **Knowledge bases** | ❌ | ❌ | ❌ | ✅ |
+| **Bing grounding** | ❌ | ❌ | ❌ | ✅ |
+| **Enterprise support** | ❌ | ❌ | ✅ | ✅ |
+
+---
+
+## Individual Plans
+
+### Copilot Free
+- No-cost entry point with limited usage
+- Automatic model selection only
+- Best for: evaluation and light personal use
+
+### Copilot Pro ($10/user/mo)
+- Unlimited code completions
+- Model selection across supported AI models
+- Access to cloud agent
+- Monthly AI credits allowance for eligible usage beyond completions
+- Best for: individual developers who want full Copilot capability
+
+### Copilot Pro+ and Copilot Max
+- **Pro+**: Everything in Pro plus higher AI credits and premium model access
+- **Max**: Highest individual AI credits and priority access to new models
+
+### Copilot Student
+- For verified students
+- Unlimited completions plus an AI credits allowance
 
 ---
 
@@ -42,19 +65,27 @@ GitHub Copilot is an AI-powered developer tool that helps write code faster, und
 
 ### Copilot Business ($19/user/mo)
 - Centralized seat management and billing
-- Organization-wide policy controls (enable/disable features)
-- IP indemnity and content exclusions
+- Organization-wide policy controls
+- Pooled AI credits at the billing entity level
 - Audit log integration
-- SSO-backed access
-- Best for: Teams that want managed AI assistance with admin controls
+- Best for: teams that want managed AI assistance with admin controls
+
+> Note: Starting April 22, 2026, new self-serve sign-ups for Copilot Business for orgs on GitHub Free/Team are temporarily paused.
 
 ### Copilot Enterprise ($39/user/mo)
 - Everything in Business, plus:
-- **Knowledge Bases** – Index internal repositories for context-aware responses
-- **Custom Models** – Fine-tuned models for your codebase and patterns
-- **Bing integration** – Web-grounded answers for documentation questions
-- **Priority support** – Dedicated onboarding and enterprise SLAs
-- Best for: Large orgs wanting AI deeply integrated with their internal codebase
+- **Knowledge bases** – Index internal repositories for context-aware responses
+- **Bing integration** – Web-grounded answers for documentation and research questions
+- **Enterprise knowledge context** – Richer internal context on GitHub.com experiences
+- Best for: large GitHub Enterprise Cloud orgs wanting AI deeply integrated with their internal codebase
+
+---
+
+## AI Models
+
+GitHub Copilot supports a broad set of models from OpenAI, Anthropic, Google, GitHub, Microsoft, xAI, and Moonshot AI. Current examples include GPT-5 mini, GPT-5.3-Codex, GPT-5.4/5.5/5.6 variants, Claude Sonnet 5, Claude Opus 5, Gemini 3.6 Flash, Raptor mini, MAI-Code-1-Flash, Grok 4.5, and Kimi K2.7 Code.
+
+For the current full list, see [Supported AI models in GitHub Copilot](https://docs.github.com/en/copilot/reference/ai-models/supported-models).
 
 ---
 
@@ -71,10 +102,11 @@ Administrators can:
 
 ## Privacy and IP Protection
 
-- **No training on your code** – Business and Enterprise data is never used to train models
+- **No training on your code** – Business and Enterprise data is not used to train the underlying foundation models
 - **Content exclusions** – Specify files/repos that Copilot should not reference
-- **IP indemnity** – Microsoft provides intellectual property protection for Copilot output (Business/Enterprise)
-- **Data handling** – Prompts and suggestions are not stored beyond the session
+- **IP indemnity** – Eligible paid organizational plans include IP indemnity protections
+- **Data handling** – Review plan-specific data handling in the Copilot Trust Center and docs
+- **Billing note** – Code completions are **not** billed as AI credits and remain unlimited for paid plans
 
 ---
 
@@ -89,7 +121,8 @@ Administrators can:
 
 ## References
 
-- [GitHub Copilot Plans](https://github.com/features/copilot/plans)
-- [Copilot for Business Documentation](https://docs.github.com/en/copilot/managing-copilot/managing-copilot-for-your-enterprise)
-- [Copilot Trust Center](https://resources.github.com/copilot-trust-center/)
-- [Getting Started Guide](https://docs.github.com/en/copilot/getting-started)
+- [GitHub Copilot documentation](https://docs.github.com/en/copilot)
+- [Plans for GitHub Copilot](https://docs.github.com/en/copilot/get-started/plans)
+- [Supported AI models](https://docs.github.com/en/copilot/reference/ai-models/supported-models)
+- [Models and pricing](https://docs.github.com/en/copilot/reference/copilot-billing/models-and-pricing)
+- [Copilot Trust Center](https://copilot.github.trust.page/)

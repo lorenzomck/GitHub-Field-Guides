@@ -14,16 +14,19 @@
 | Resource | Link |
 |----------|------|
 | GitHub Pricing | [github.com/pricing](https://github.com/pricing) |
+| GitHub Plans | [docs.github.com](https://docs.github.com/en/get-started/learning-about-github/githubs-plans) |
 | Enterprise Overview | [github.com/enterprise](https://github.com/enterprise) |
-| Copilot Plans | [github.com/features/copilot/plans](https://github.com/features/copilot/plans) |
+| Copilot documentation | [docs.github.com/copilot](https://docs.github.com/en/copilot) |
 | Contact Sales | [github.com/enterprise/contact](https://github.com/enterprise/contact) |
 
 ### Security
 | Resource | Link |
 |----------|------|
 | GitHub Security | [github.com/security](https://github.com/security) |
-| Advanced Security Overview | [github.com/enterprise/advanced-security](https://github.com/enterprise/advanced-security) |
-| Copilot Trust Center | [resources.github.com/copilot-trust-center](https://resources.github.com/copilot-trust-center/) |
+| GitHub Advanced Security Overview | [docs.github.com](https://docs.github.com/en/get-started/learning-about-github/about-github-advanced-security) |
+| Code Scanning | [docs.github.com](https://docs.github.com/en/code-security/code-scanning) |
+| Secret Scanning | [docs.github.com](https://docs.github.com/en/code-security/secret-scanning) |
+| Copilot Trust Center | [copilot.github.trust.page](https://copilot.github.trust.page/) |
 | Security Advisories | [github.com/advisories](https://github.com/advisories) |
 
 ---
@@ -43,7 +46,7 @@
 |----------|------|-------------|
 | GitHub Skills | [skills.github.com](https://skills.github.com) | Interactive, free learning paths |
 | Microsoft Learn – GitHub | [learn.microsoft.com](https://learn.microsoft.com/en-us/training/github/) | Certification-ready training modules |
-| GitHub Certifications | [resources.github.com/learn/certifications](https://resources.github.com/learn/certifications/) | Official GitHub certifications |
+| GitHub Certifications | [resources.github.com/learn/certifications](https://resources.github.com/learn/certifications) | Official GitHub certifications |
 | GitHub YouTube | [youtube.com/@GitHub](https://youtube.com/@GitHub) | Tutorials, demos, and events |
 
 ---
@@ -53,7 +56,7 @@
 | Resource | Description |
 |----------|-------------|
 | [Enterprise best practices](https://docs.github.com/en/enterprise-cloud@latest/admin/overview/best-practices-for-enterprises) | Official governance and setup guidance |
-| [Managing SAML SSO](https://docs.github.com/en/enterprise-cloud@latest/admin/identity-and-access-management) | Identity provider integration |
+| [Managing SAML SSO](https://docs.github.com/en/enterprise-cloud@latest/admin/managing-iam/using-saml-for-enterprise-iam) | Identity provider integration |
 | [Audit log events](https://docs.github.com/en/enterprise-cloud@latest/admin/monitoring-activity-in-your-enterprise) | Event reference for compliance |
 | [Organization management](https://docs.github.com/en/organizations) | Teams, repos, and permissions |
 | [Repository best practices](https://docs.github.com/en/repositories/creating-and-managing-repositories/best-practices-for-repositories) | Repo structure and hygiene |
@@ -68,7 +71,7 @@
 | [GitHub Flow](https://docs.github.com/en/get-started/using-github/github-flow) | Recommended branching strategy |
 | [GitHub CLI](https://cli.github.com) | Command-line tool for GitHub |
 | [GitHub Desktop](https://desktop.github.com) | GUI client for Git and GitHub |
-| [Copilot in VS Code](https://docs.github.com/en/copilot/getting-started) | Getting started with AI assistance |
+| [Copilot Quickstart](https://docs.github.com/en/copilot/get-started/quickstart) | Getting started with AI assistance |
 
 ---
 

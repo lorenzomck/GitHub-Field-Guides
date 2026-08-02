@@ -2,13 +2,13 @@
 
 GitHub Actions is GitHub's native automation and orchestration platform for software delivery and operational workflows. It allows teams to respond to repository events, execute CI/CD pipelines, enforce governance, and integrate external systems without leaving the GitHub platform.
 
-> Official docs: <https://docs.github.com/actions>
+> Official docs: <https://docs.github.com/en/actions>
 
 ## Why Teams Adopt GitHub Actions
 
 - **Native to GitHub:** Source, pull requests, checks, packages, releases, environments, and security features are tightly integrated.
 - **Event-driven:** Automations can trigger from pushes, pull requests, schedules, labels, releases, deployments, discussions, and manual dispatches.
-- **Flexible compute:** Use GitHub-hosted runners, self-hosted runners, larger runners, or Kubernetes-backed scale sets.
+- **Flexible compute:** Use GitHub-hosted runners on Linux, Windows, and macOS, or extend to larger runners, GPU runners, self-hosted runners, and Kubernetes-backed scale sets.
 - **Composable:** Build from marketplace actions, reusable workflows, and composite actions.
 - **Governable:** Fine-grained permissions, environment protections, required workflows, OIDC federation, and auditability support enterprise use.
 
@@ -153,6 +153,12 @@ jobs:
 - **From GitLab CI:** Jobs/stages map conceptually, though Actions uses job dependency graphs instead of stage-only sequencing.
 - **From CircleCI:** Parallelism and orbs map to matrices, reusable workflows, and composite actions.
 
+## Billing and Capacity Snapshot
+
+- GitHub-hosted runner usage is billed per minute, with different multipliers by operating system.
+- Included GitHub Actions minutes vary by plan: **GitHub Free: 2,000/month**, **Team: 3,000/month**, **Enterprise: 50,000/month**.
+- Larger runners and GPU runners are premium capacity options and should be governed separately from standard CI usage.
+
 ## Best Practices for Beginners
 
 - Keep workflows in source control and review them like application code.
@@ -174,7 +180,7 @@ jobs:
 
 ## Reference Links
 
-- [Understanding GitHub Actions](https://docs.github.com/actions/learn-github-actions/understanding-github-actions)
-- [Workflow syntax](https://docs.github.com/actions/using-workflows/workflow-syntax-for-github-actions)
-- [Events that trigger workflows](https://docs.github.com/actions/using-workflows/events-that-trigger-workflows)
-- [Choosing runners](https://docs.github.com/actions/using-github-hosted-runners/about-github-hosted-runners)
+- [Understanding GitHub Actions](https://docs.github.com/en/actions/get-started/understand-github-actions)
+- [Workflow syntax](https://docs.github.com/en/actions/reference/workflows-and-actions/workflow-syntax)
+- [Events that trigger workflows](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows)
+- [Choosing runners](https://docs.github.com/en/actions/concepts/runners/github-hosted-runners)

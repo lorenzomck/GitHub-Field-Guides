@@ -8,10 +8,11 @@ GitHub is no longer just a source code host; it is a strategic software platform
 
 | Signal | Why it Matters | Source |
 | --- | --- | --- |
-| **150M+ developers** rely on GitHub; some GitHub enterprise pages now reference **180M+** | Indicates unrivaled ecosystem gravity, talent familiarity, and partner integration density | https://github.com/why-github, https://github.com/enterprise |
+| **100M+ developers** use GitHub | Indicates unrivaled ecosystem gravity, talent familiarity, and partner integration density | https://github.com/about |
 | **90%+ of Fortune 100** use GitHub | Demonstrates enterprise-scale trust and relevance for regulated, complex organizations | https://github.com/why-github |
+| **150,000+ organizations** use GitHub Copilot | Shows AI adoption at meaningful enterprise scale | https://github.com/features/copilot/copilot-business |
 | Backed by **Microsoft** | Adds financial durability, cloud scale, enterprise procurement familiarity, and integration reach | https://news.microsoft.com/2018/06/04/microsoft-to-acquire-github-for-7-5-billion/ |
-| Largest open source community | Accelerates hiring, InnerSource adoption, reuse, and innovation sourcing | https://github.com/about |
+| Copilot is the **#1 AI coding assistant** | Strengthens GitHub's AI leadership story for engineering organizations | https://github.com/features/copilot |
 
 > Suggested executive framing: **GitHub is where software talent already works, where open source innovation happens first, and where enterprise standardization increasingly converges.**
 
@@ -44,7 +45,7 @@ GitHub's platform strategy reduces this sprawl through:
 
 - GitHub Enterprise for governance and identity
 - GitHub Actions for CI/CD and automation
-- GitHub Advanced Security for code, secret, and dependency protection
+- GitHub Code Security and GitHub Secret Protection for code, secret, and dependency protection
 - GitHub Codespaces for consistent cloud development environments
 - GitHub Copilot for embedded AI assistance
 - GitHub Projects, Discussions, Issues, and Packages for surrounding workflows
@@ -56,10 +57,10 @@ This matters because the cost of fragmented delivery platforms usually appears o
 The strategic conversation has shifted from "Where do we host code?" to "Which platform best amplifies our engineering capacity?" GitHub is advantaged because AI is embedded in the daily flow of work:
 
 - inline code generation and chat via GitHub Copilot
-- repository-aware assistance
-- workflow automation through Actions
+- multi-model access across 7 providers and 20+ models
+- code review, extensions, and MCP support
+- Copilot coding agent and cloud agent workflows
 - security remediation suggestions
-- increasing support for agentic development workflows
 
 For leadership teams, the consequence is simple: platform decisions now affect both **software factory efficiency** and **AI-readiness**.
 
@@ -80,7 +81,7 @@ This does **not** make GitHub only an Azure story. GitHub remains broadly multi-
 
 GitHub's roadmap has moved beyond repository hosting into an AI-powered engineering system. Executive teams should care less about individual features and more about the pace of compounding platform improvements:
 
-- Copilot expansion from completion to chat, enterprise knowledge, and agentic workflows
+- Copilot expansion from completion to chat, code review, extensions, and cloud agents
 - increasing supply-chain and code-security capabilities
 - richer Actions runners, reusable workflows, and deployment automation
 - enterprise controls for policy, identity, audit, and governance
@@ -127,9 +128,9 @@ While analyst reports evolve annually and may require licensed access, GitHub ca
 
 | Analyst Lens | Relevance to GitHub | Public Pointer |
 | --- | --- | --- |
-| Gartner application security testing and DevSecOps discussions | Supports GitHub Advanced Security positioning in secure software delivery | https://github.com/solutions/use-case/devsecops |
-| Forrester Total Economic Impact studies and enterprise platform evaluations | Useful for CFO and transformation audiences seeking financial justification | https://resources.github.com/enterprise/ |
-| IDC / ecosystem benchmarking | Helps frame productivity, modernization, and platform standardization benefits | https://resources.github.com/ |
+| DevSecOps and secure software delivery evaluations | Supports GitHub Code Security and GitHub Secret Protection positioning in secure software delivery | https://github.com/solutions/use-case/devsecops |
+| Forrester Total Economic Impact studies and enterprise platform evaluations | Useful for CFO and transformation audiences seeking financial justification | https://github.com/resources/articles |
+| IDC / ecosystem benchmarking | Helps frame productivity, modernization, and platform standardization benefits | https://github.com/resources/articles |
 
 **Practical guidance:** use analyst material as supporting evidence, but anchor the decision on your own developer headcount, delivery bottlenecks, security exposure, and platform complexity.
 
@@ -150,5 +151,6 @@ While analyst reports evolve annually and may require licensed access, GitHub ca
 - GitHub Why GitHub: https://github.com/why-github
 - GitHub Enterprise: https://github.com/enterprise
 - GitHub About: https://github.com/about
+- GitHub Copilot: https://docs.github.com/en/copilot
 - GitHub DevSecOps: https://github.com/solutions/use-case/devsecops
 - Microsoft acquisition announcement: https://news.microsoft.com/2018/06/04/microsoft-to-acquire-github-for-7-5-billion/
