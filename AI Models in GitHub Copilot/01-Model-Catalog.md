@@ -2,7 +2,7 @@
 
 ## Overview
 
-GitHub Copilot provides access to AI models from multiple providers — OpenAI, Anthropic, Google, Microsoft, and GitHub's own fine-tuned models. This document catalogs every model currently available.
+GitHub Copilot provides access to AI models from multiple providers — OpenAI, Anthropic, Google, Microsoft, xAI, Moonshot AI, and GitHub's own fine-tuned models. This document catalogs every model currently available.
 
 ---
 
@@ -16,10 +16,18 @@ GitHub Copilot provides access to AI models from multiple providers — OpenAI, 
 | **GPT-5.4 mini** | Lightweight | GA | Standard | Codebase exploration, grep-style tool use |
 | **GPT-5.4 nano** | Lightweight | GA | Standard | Ultra-low-cost lightweight tasks |
 | **GPT-5.5** | Powerful | GA | Standard + Long context | Deep reasoning, complex debugging, advanced architecture |
+| **GPT-5.6 Luna** | Lightweight | GA | Standard + Long context | Ultra-low-cost tasks with extended context support |
+| **GPT-5.6 Terra** | Versatile | GA | Standard + Long context | General-purpose coding with cache write optimization |
+| **GPT-5.6 Sol** | Powerful | GA | Standard + Long context | Deep reasoning and agentic work with cache write optimization |
 
 ### Long Context Support
 - **GPT-5.4** – Default tier up to 272K tokens; Long context tier above 272K
 - **GPT-5.5** – Default tier up to 272K tokens; Long context tier above 272K
+- **GPT-5.6 Luna** – Default tier up to 200K tokens; Long context tier above 200K
+- **GPT-5.6 Terra** – Default tier up to 272K tokens; Long context tier above 272K
+- **GPT-5.6 Sol** – Default tier up to 272K tokens; Long context tier above 272K
+
+> **Note:** GPT-5.6 models include a cache write cost in addition to cached input pricing.
 
 ---
 
@@ -31,15 +39,16 @@ GitHub Copilot provides access to AI models from multiple providers — OpenAI, 
 | **Claude Sonnet 4** | Versatile | GA | General-purpose coding, complex problem-solving |
 | **Claude Sonnet 4.5** | Versatile | GA | General-purpose coding and agent tasks |
 | **Claude Sonnet 4.6** | Versatile | GA | General-purpose coding and agent tasks |
-| **Claude Sonnet 5** | Versatile | GA | General-purpose coding and agent tasks (promotional pricing) |
+| **Claude Sonnet 5** | Versatile | GA | General-purpose coding and agent tasks (promotional pricing through Aug 31, 2026) |
 | **Claude Opus 4.5** | Powerful | GA | Complex problem-solving, sophisticated reasoning |
 | **Claude Opus 4.6** | Powerful | GA | Complex problem-solving, sophisticated reasoning |
 | **Claude Opus 4.7** | Powerful | GA | Complex problem-solving, sophisticated reasoning |
 | **Claude Opus 4.8** | Powerful | GA | Complex problem-solving, sophisticated reasoning |
-| **Claude Opus 4.8 (fast mode)** | Powerful | Preview | Fast complex reasoning with higher throughput |
+| **Claude Opus 5** | Powerful | GA | Complex problem-solving, sophisticated reasoning |
+| **Claude Opus 4.8 (fast mode)** | Powerful | GA | Fast complex reasoning with higher throughput |
 | **Claude Fable 5** | Powerful | GA | Long-horizon autonomous coding, first-attempt correctness |
 
-> **Note:** Claude Fable 5 is currently unavailable per Anthropic's announcement. Check back for updates.
+> **Note:** Claude Fable 5 is not covered by GitHub's data retention agreement. Check [supported models docs](https://docs.github.com/en/copilot/reference/ai-models/supported-models) for current availability.
 
 ---
 
@@ -47,13 +56,32 @@ GitHub Copilot provides access to AI models from multiple providers — OpenAI, 
 
 | Model | Category | Release Status | Context | Best For |
 |-------|----------|----------------|---------|----------|
-| **Gemini 2.5 Pro** | Powerful | GA | Standard | Complex code generation, debugging, research |
-| **Gemini 3 Flash** | Lightweight | Public Preview | Standard | Fast, reliable lightweight coding |
 | **Gemini 3.1 Pro** | Powerful | Public Preview | Standard + Long context | Edit-then-test loops with high tool precision |
 | **Gemini 3.5 Flash** | Lightweight | GA | Standard | Fast, reliable lightweight coding |
+| **Gemini 3.6 Flash** | Versatile | GA | Standard | Balanced speed and capability for general coding |
 
 ### Long Context Support
 - **Gemini 3.1 Pro** – Default tier up to 200K tokens; Long context tier above 200K
+
+---
+
+## xAI Models (Grok)
+
+| Model | Category | Release Status | Context | Best For |
+|-------|----------|----------------|---------|----------|
+| **Grok 4.5** | Versatile | GA | Standard + Long context | General-purpose coding with strong reasoning |
+
+### Long Context Support
+- **Grok 4.5** – Default tier up to 200K tokens; Long context tier above 200K
+
+---
+
+## Moonshot AI Models (Kimi)
+
+| Model | Category | Release Status | Best For |
+|-------|----------|----------------|----------|
+| **Kimi K2.7 Code** | Versatile | GA | Cost-efficient general coding |
+| **Kimi K3** | Powerful | GA | Complex problem-solving and reasoning |
 
 ---
 

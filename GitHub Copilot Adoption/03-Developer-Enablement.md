@@ -49,7 +49,9 @@ Help developers move from basic access to confident, effective day-to-day usage 
 | Inline completions | Boilerplate, repetitive code, patterns | Generate a serializer or DTO mapping |
 | Copilot Chat | Explain, refactor, test, document | Ask for unit tests for a service class |
 | Agent mode | Multi-step repo changes with validation | Implement scoped feature work with tests |
+| Copilot Coding Agent | Autonomous background PR creation | Assign an issue and let Copilot implement and open a PR |
 | CLI assistance | Terminal-centric debugging and automation | Investigate failing tests or create docs |
+| Copilot Extensions/MCP | Integrate external tools into Copilot | Query databases, documentation, or APIs from chat |
 
 ## Hands-On Exercises
 

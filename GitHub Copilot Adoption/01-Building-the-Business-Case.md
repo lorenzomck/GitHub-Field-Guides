@@ -47,7 +47,7 @@ Payback Period = Total Cost / Monthly Benefit
 | Enablement/admin cost | $35,000 | $35,000 | $35,000 |
 | Net benefit | $571,000 | $1,101,400 | $1,565,500 |
 
-\*Replace with your negotiated pricing and seat mix.
+\*Replace with your negotiated pricing and seat mix. Base pricing: Copilot Business $19/user/mo ($34,200/yr for 150 users) or Enterprise $39/user/mo ($70,200/yr). Additional AI credit overage may apply under usage-based billing.
 
 ## Productivity Metrics to Track
 

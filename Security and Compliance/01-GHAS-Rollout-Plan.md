@@ -4,6 +4,8 @@
 
 Roll out GitHub Advanced Security (GHAS) in a measurable, low-friction way that improves developer security outcomes without overwhelming teams. The program should establish a repeatable adoption model that starts with a representative pilot and scales to the full organization.
 
+> **Licensing Note:** As of 2026, GitHub Advanced Security is sold as two separate products: **Secret Protection** ($19/active committer/month) — covering secret scanning and push protection — and **Code Security** ($30/active committer/month) — covering CodeQL code scanning and dependency review. These can be purchased independently. This rollout plan covers both capabilities; adjust scope based on your licensing.
+
 ## Outcomes to Target
 
 | Outcome | Why it matters | Example KPI |
@@ -28,7 +30,7 @@ Roll out GitHub Advanced Security (GHAS) in a measurable, low-friction way that 
 
 ### Readiness Checklist
 
-- [ ] Confirm GHAS licensing and target organizations.
+- [ ] Confirm GHAS licensing — determine whether to purchase Secret Protection, Code Security, or both — and target organizations.
 - [ ] Classify repositories by business criticality, language, and CI maturity.
 - [ ] Define severity-based remediation SLAs.
 - [ ] Publish exception and risk acceptance workflow.

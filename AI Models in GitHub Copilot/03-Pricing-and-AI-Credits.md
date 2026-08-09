@@ -18,16 +18,25 @@ GitHub Copilot uses an **AI Credits** billing system. Every interaction consumes
 
 ## What's Included (Free with Your Plan)
 
-| Plan | Included AI Credits | Code Completions |
-|------|-------------------|------------------|
-| Copilot Free | Limited allowance | 2,000/month |
-| Copilot Pro ($10/mo) | ~$15 value/month | Unlimited |
-| Copilot Pro+ ($39/mo) | ~$70 value/month | Unlimited |
-| Copilot Max ($100/mo) | ~$200 value/month | Unlimited |
-| Copilot Business ($19/user/mo) | $19/user pooled | Unlimited |
-| Copilot Enterprise ($39/user/mo) | $39/user pooled | Unlimited |
+### Individual Plans
 
-> **Important:** Code completions and next-edit suggestions are **not billed** in AI credits. They remain unlimited on all paid plans.
+| Plan | Price | Base Credits | Flex Allotment | Total Monthly AI Credits | Code Completions |
+|------|-------|-------------|----------------|--------------------------|------------------|
+| Copilot Free | $0 | Limited | — | Limited | 2,000/month |
+| Copilot Pro | $10/mo | 1,000 | 500 | 1,500 | Unlimited |
+| Copilot Pro+ | $39/mo | 3,900 | 3,100 | 7,000 | Unlimited |
+| Copilot Max | $100/mo | 10,000 | 10,000 | 20,000 | Unlimited |
+
+### Organization/Enterprise Plans
+
+| Plan | Price | AI Credits per User/Month | Pool Behavior | Code Completions |
+|------|-------|--------------------------|---------------|------------------|
+| Copilot Business | $19/user/mo | 1,900 | Pooled at billing entity | Unlimited |
+| Copilot Enterprise | $39/user/mo | 3,900 | Pooled at billing entity | Unlimited |
+
+> **Promotional:** Existing Business/Enterprise customers receive elevated credits (3,000 and 7,000 per user respectively) for the first three months of usage-based billing (June 1 – September 1, 2026).
+
+> **Important:** Code completions and next-edit suggestions are **not billed** in AI credits. They remain unlimited on all paid plans. When AI credits are exhausted, additional usage is billed at $0.01 USD per AI credit.
 
 ---
 
@@ -35,16 +44,24 @@ GitHub Copilot uses an **AI Credits** billing system. Every interaction consumes
 
 ### OpenAI
 
-| Model | Input | Cached Input | Output | Category |
-|-------|------:|-------------:|-------:|----------|
-| GPT-5.4 nano | $0.20 | $0.02 | $1.25 | Lightweight |
-| GPT-5 mini | $0.25 | $0.025 | $2.00 | Lightweight |
-| GPT-5.4 mini | $0.75 | $0.075 | $4.50 | Lightweight |
-| GPT-5.3-Codex | $1.75 | $0.175 | $14.00 | Powerful |
-| GPT-5.4 | $2.50 | $0.25 | $15.00 | Versatile |
-| GPT-5.4 (long context) | $5.00 | $0.50 | $22.50 | Versatile |
-| GPT-5.5 | $5.00 | $0.50 | $30.00 | Powerful |
-| GPT-5.5 (long context) | $10.00 | $1.00 | $45.00 | Powerful |
+| Model | Input | Cached Input | Cache Write | Output | Category |
+|-------|------:|-------------:|------------:|-------:|----------|
+| GPT-5.4 nano | $0.20 | $0.02 | — | $1.25 | Lightweight |
+| GPT-5.6 Luna | $0.20 | $0.02 | $0.25 | $1.20 | Lightweight |
+| GPT-5.6 Luna (long context) | $0.40 | $0.04 | $0.50 | $1.80 | Lightweight |
+| GPT-5 mini | $0.25 | $0.025 | — | $2.00 | Lightweight |
+| GPT-5.4 mini | $0.75 | $0.075 | — | $4.50 | Lightweight |
+| GPT-5.3-Codex | $1.75 | $0.175 | — | $14.00 | Powerful |
+| GPT-5.6 Terra | $2.00 | $0.20 | $2.50 | $12.00 | Versatile |
+| GPT-5.6 Terra (long context) | $4.00 | $0.40 | $5.00 | $18.00 | Versatile |
+| GPT-5.4 | $2.50 | $0.25 | — | $15.00 | Versatile |
+| GPT-5.4 (long context) | $5.00 | $0.50 | — | $22.50 | Versatile |
+| GPT-5.5 | $5.00 | $0.50 | — | $30.00 | Powerful |
+| GPT-5.6 Sol | $5.00 | $0.50 | $6.25 | $30.00 | Powerful |
+| GPT-5.5 (long context) | $10.00 | $1.00 | — | $45.00 | Powerful |
+| GPT-5.6 Sol (long context) | $10.00 | $1.00 | $12.50 | $45.00 | Powerful |
+
+> **Note:** GPT-5.6 models include a cache write cost. Earlier OpenAI models do not.
 
 ### Anthropic
 
@@ -53,7 +70,7 @@ GitHub Copilot uses an **AI Credits** billing system. Every interaction consumes
 | Claude Haiku 4.5 | $1.00 | $0.10 | $1.25 | $5.00 | Versatile |
 | Claude Sonnet 5 ⭐ | $2.00 | $0.20 | $2.50 | $10.00 | Versatile |
 | Claude Sonnet 4/4.5/4.6 | $3.00 | $0.30 | $3.75 | $15.00 | Versatile |
-| Claude Opus 4.5–4.8 | $5.00 | $0.50 | $6.25 | $25.00 | Powerful |
+| Claude Opus 4.5–4.8, Opus 5 | $5.00 | $0.50 | $6.25 | $25.00 | Powerful |
 | Claude Opus 4.8 (fast) | $10.00 | $1.00 | $12.50 | $50.00 | Powerful |
 | Claude Fable 5 | $10.00 | $1.00 | $12.50 | $50.00 | Powerful |
 
@@ -63,11 +80,24 @@ GitHub Copilot uses an **AI Credits** billing system. Every interaction consumes
 
 | Model | Input | Cached Input | Output | Category |
 |-------|------:|-------------:|-------:|----------|
-| Gemini 3 Flash | $0.50 | $0.05 | $3.00 | Lightweight |
-| Gemini 2.5 Pro | $1.25 | $0.125 | $10.00 | Powerful |
 | Gemini 3.5 Flash | $1.50 | $0.15 | $9.00 | Lightweight |
+| Gemini 3.6 Flash | $1.50 | $0.15 | $7.50 | Versatile |
 | Gemini 3.1 Pro | $2.00 | $0.20 | $12.00 | Powerful |
 | Gemini 3.1 Pro (long context) | $4.00 | $0.40 | $18.00 | Powerful |
+
+### xAI
+
+| Model | Input | Cached Input | Output | Category |
+|-------|------:|-------------:|-------:|----------|
+| Grok 4.5 | $2.00 | $0.50 | $6.00 | Versatile |
+| Grok 4.5 (long context) | $4.00 | $1.00 | $12.00 | Versatile |
+
+### Moonshot AI
+
+| Model | Input | Cached Input | Output | Category |
+|-------|------:|-------------:|-------:|----------|
+| Kimi K2.7 Code | $0.95 | $0.19 | $4.00 | Versatile |
+| Kimi K3 | $3.00 | $0.30 | $15.00 | Powerful |
 
 ### Microsoft & GitHub
 
@@ -120,10 +150,13 @@ GitHub Copilot uses an **AI Credits** billing system. Every interaction consumes
 ## Business/Enterprise Pooled Credits
 
 For Copilot Business ($19/user/mo) and Enterprise ($39/user/mo):
+- Each user contributes **1,900** (Business) or **3,900** (Enterprise) AI credits to a shared pool
 - Credits are **pooled** at the billing entity (org or enterprise) level
 - Individual users don't have hard caps — the pool absorbs spikes
-- Admins can monitor pool consumption and set alerts
-- Overage beyond the pool is billed at standard per-token rates
+- Admins can monitor pool consumption and set alerts/budgets
+- Overage beyond the pool is billed at $0.01 USD per AI credit
+
+> **Promotional (June 1 – September 1, 2026):** Existing customers receive elevated allowances during the transition to usage-based billing: 3,000 credits/user (Business) and 7,000 credits/user (Enterprise).
 
 ---
 

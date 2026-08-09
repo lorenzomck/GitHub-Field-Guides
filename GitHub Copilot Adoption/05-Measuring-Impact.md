@@ -72,6 +72,8 @@ Use three evidence layers:
 | Loaded hourly cost | $90 |
 | Annualized benefit | $1,168,128 |
 | Annual program cost | $92,000 |
+
+> **Note:** Program cost should include base Copilot licensing ($19/user/mo for Business or $39/user/mo for Enterprise), potential AI credit overage, plus enablement/admin overhead. The example above assumes a negotiated blended rate.
 | Net benefit | $1,076,128 |
 
 Formula:
