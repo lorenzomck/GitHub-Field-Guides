@@ -8,7 +8,7 @@ GitHub Actions is GitHub's native automation and orchestration platform for soft
 
 - **Native to GitHub:** Source, pull requests, checks, packages, releases, environments, and security features are tightly integrated.
 - **Event-driven:** Automations can trigger from pushes, pull requests, schedules, labels, releases, deployments, discussions, and manual dispatches.
-- **Flexible compute:** Use GitHub-hosted runners, self-hosted runners, larger runners, or Kubernetes-backed scale sets.
+- **Flexible compute:** Use GitHub-hosted runners, self-hosted runners, larger runners, GPU runners, Apple Silicon runners, or Kubernetes-backed scale sets.
 - **Composable:** Build from marketplace actions, reusable workflows, and composite actions.
 - **Governable:** Fine-grained permissions, environment protections, required workflows, OIDC federation, and auditability support enterprise use.
 

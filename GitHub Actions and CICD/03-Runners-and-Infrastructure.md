@@ -10,6 +10,8 @@ Runner strategy is one of the most important architectural choices in GitHub Act
 |---|---|---|---|
 | **GitHub-hosted runners** | GitHub | Standard CI/CD, fast onboarding, low ops burden | Less control over network and customization |
 | **Larger runners** | GitHub | High-performance or specialized workloads | Higher cost for premium capacity |
+| **GPU runners** | GitHub | ML/AI workloads, CUDA builds, model training/inference | Premium cost, limited availability |
+| **Apple Silicon runners** | GitHub | macOS/iOS builds requiring ARM architecture | macOS-specific workloads only |
 | **Self-hosted runners** | Customer | Private network access, custom tooling, compliance constraints | You own patching, scaling, and security |
 | **Runner scale sets (ARC)** | Customer + Kubernetes | Elastic self-hosted fleets | Higher platform complexity |
 

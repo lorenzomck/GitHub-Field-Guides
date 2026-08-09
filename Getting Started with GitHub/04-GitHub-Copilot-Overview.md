@@ -21,11 +21,10 @@ GitHub Copilot is an AI-powered developer tool that helps write code faster, und
 
 ## Plans Comparison
 
-| Feature | Free | Pro | Business | Enterprise |
+| Feature | Free | Pro ($10/mo) | Business ($19/user/mo) | Enterprise ($39/user/mo) |
 |---------|------|-----|----------|------------|
-| **Price** | $0 | $10/user/mo | $19/user/mo | $39/user/mo |
 | **Code completions** | 2,000/mo | Unlimited | Unlimited | Unlimited |
-| **Chat/Agent requests** | 50/mo | Unlimited | Unlimited | Unlimited |
+| **AI credits included** | Limited | 1,500/mo | 1,900/user (pooled) | 3,900/user (pooled) |
 | **Premium AI models** | Basic only | Broad selection | Broad selection | Advanced + Custom |
 | **Cloud agent** | ❌ | ✅ | ✅ | ✅ |
 | **Code review** | ❌ | ✅ | ✅ | ✅ |
@@ -35,6 +34,8 @@ GitHub Copilot is an AI-powered developer tool that helps write code faster, und
 | **Internal code context** | ❌ | ❌ | ❌ | ✅ |
 | **Custom models** | ❌ | ❌ | ❌ | ✅ |
 | **Enterprise support** | ❌ | ❌ | ❌ | ✅ |
+
+> **Note:** All plans now use usage-based billing with AI credits. Code completions and next-edit suggestions remain unlimited and do not consume credits. Overage beyond included credits is billed at $0.01/credit.
 
 ---
 
